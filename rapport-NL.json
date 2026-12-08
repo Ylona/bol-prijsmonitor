@@ -1,13 +1,13 @@
 {
-  "gegenereerd": "2026-11-19T08:56:06.143Z",
+  "gegenereerd": "2026-12-08T12:58:30.822Z",
   "land": "NL",
-  "aantalProducten": 37,
-  "aantalVeilig": 1011,
+  "aantalProducten": 51,
+  "aantalVeilig": 985,
   "producten": [
     {
-      "product": "8715658380658",
-      "ean": "8715658380658",
-      "offerId": "fb28bc0e-883e-4223-a009-1ea89d41fdd8",
+      "product": "8715658370062",
+      "ean": "8715658370062",
+      "offerId": "9acc78b8-72d7-4a7d-85d0-def1f64abbe1",
       "eigenPrijs": 14.95,
       "laagsteConcurrent": 9.49,
       "verschil": 5.46,
@@ -17,6 +17,91 @@
           "retailerId": "1840300",
           "prijs": 9.49,
           "verschil": 5.46,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
+      "product": "8715658370536",
+      "ean": "8715658370536",
+      "offerId": "171442cd-8a69-4d02-b284-c74464b3a0bd",
+      "eigenPrijs": 14.95,
+      "laagsteConcurrent": 9.49,
+      "verschil": 5.46,
+      "concurrenten": [
+        {
+          "retailerNaam": "Bliksma Retail B.V.",
+          "retailerId": "1840300",
+          "prijs": 9.49,
+          "verschil": 5.46,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
+      "product": "8719214758448",
+      "ean": "8719214758448",
+      "offerId": "ffa4f8a2-a75f-4ccc-b2ce-d8be89207b5c",
+      "eigenPrijs": 10.99,
+      "laagsteConcurrent": 9.2,
+      "verschil": 1.79,
+      "concurrenten": [
+        {
+          "retailerNaam": "Seuren Toys Drogist",
+          "retailerId": "1684975",
+          "prijs": 9.2,
+          "verschil": 1.79,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
+      "product": "8715658380368",
+      "ean": "8715658380368",
+      "offerId": "a729a65e-e233-c45b-e053-4782010a469d",
+      "eigenPrijs": 12.45,
+      "laagsteConcurrent": 10.95,
+      "verschil": 1.5,
+      "concurrenten": [
+        {
+          "retailerNaam": "Bliksma Retail B.V.",
+          "retailerId": "1840300",
+          "prijs": 10.95,
+          "verschil": 1.5,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
+      "product": "8719214750749",
+      "ean": "8719214750749",
+      "offerId": "9858c30e-9291-700e-e053-4782010a1b1a",
+      "eigenPrijs": 9.99,
+      "laagsteConcurrent": 8.9,
+      "verschil": 1.09,
+      "concurrenten": [
+        {
+          "retailerNaam": "TM BOOKS",
+          "retailerId": "1715463",
+          "prijs": 8.9,
+          "verschil": 1.09,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
+      "product": "8721349102720",
+      "ean": "8721349102720",
+      "offerId": "9d232c2e-a4a5-4617-8e45-61f6282b1b88",
+      "eigenPrijs": 9.99,
+      "laagsteConcurrent": 9.28,
+      "verschil": 0.71,
+      "concurrenten": [
+        {
+          "retailerNaam": "Dorsh",
+          "retailerId": "1556816",
+          "prijs": 9.28,
+          "verschil": 0.71,
           "fulfilment": "FBR"
         }
       ]
@@ -35,6 +120,13 @@
           "prijs": 9.49,
           "verschil": 0.5,
           "fulfilment": "FBR"
+        },
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.67,
+          "verschil": 0.32,
+          "fulfilment": "FBR"
         }
       ]
     },
@@ -42,23 +134,6 @@
       "product": "8715658380665",
       "ean": "8715658380665",
       "offerId": "b6f7302c-9dad-45bc-b4b7-ebb53ed2afa1",
-      "eigenPrijs": 9.99,
-      "laagsteConcurrent": 9.49,
-      "verschil": 0.5,
-      "concurrenten": [
-        {
-          "retailerNaam": "Bliksma Retail B.V.",
-          "retailerId": "1840300",
-          "prijs": 9.49,
-          "verschil": 0.5,
-          "fulfilment": "FBR"
-        }
-      ]
-    },
-    {
-      "product": "8715658380931",
-      "ean": "8715658380931",
-      "offerId": "cff333b6-5227-4059-8ac1-d3757f370627",
       "eigenPrijs": 9.99,
       "laagsteConcurrent": 9.49,
       "verschil": 0.5,
@@ -86,6 +161,13 @@
           "prijs": 9.49,
           "verschil": 0.5,
           "fulfilment": "FBR"
+        },
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.66,
+          "verschil": 0.33,
+          "fulfilment": "FBR"
         }
       ]
     },
@@ -102,6 +184,13 @@
           "retailerId": "1840300",
           "prijs": 9.49,
           "verschil": 0.5,
+          "fulfilment": "FBR"
+        },
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.66,
+          "verschil": 0.33,
           "fulfilment": "FBR"
         }
       ]
@@ -137,6 +226,13 @@
           "prijs": 9.49,
           "verschil": 0.5,
           "fulfilment": "FBR"
+        },
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.67,
+          "verschil": 0.32,
+          "fulfilment": "FBR"
         }
       ]
     },
@@ -153,6 +249,13 @@
           "retailerId": "1840300",
           "prijs": 9.49,
           "verschil": 0.5,
+          "fulfilment": "FBR"
+        },
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.89,
+          "verschil": 0.1,
           "fulfilment": "FBR"
         }
       ]
@@ -204,6 +307,13 @@
           "retailerId": "1840300",
           "prijs": 9.49,
           "verschil": 0.5,
+          "fulfilment": "FBR"
+        },
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.66,
+          "verschil": 0.33,
           "fulfilment": "FBR"
         }
       ]
@@ -307,6 +417,13 @@
           "prijs": 9.49,
           "verschil": 0.5,
           "fulfilment": "FBR"
+        },
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.89,
+          "verschil": 0.1,
+          "fulfilment": "FBR"
         }
       ]
     },
@@ -358,6 +475,30 @@
           "prijs": 9.49,
           "verschil": 0.5,
           "fulfilment": "FBR"
+        },
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.89,
+          "verschil": 0.1,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
+      "product": "8715658380658",
+      "ean": "8715658380658",
+      "offerId": "fb28bc0e-883e-4223-a009-1ea89d41fdd8",
+      "eigenPrijs": 9.99,
+      "laagsteConcurrent": 9.49,
+      "verschil": 0.5,
+      "concurrenten": [
+        {
+          "retailerNaam": "Bliksma Retail B.V.",
+          "retailerId": "1840300",
+          "prijs": 9.49,
+          "verschil": 0.5,
+          "fulfilment": "FBR"
         }
       ]
     },
@@ -375,6 +516,13 @@
           "prijs": 9.49,
           "verschil": 0.5,
           "fulfilment": "FBR"
+        },
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.66,
+          "verschil": 0.33,
+          "fulfilment": "FBR"
         }
       ]
     },
@@ -391,6 +539,13 @@
           "retailerId": "1840300",
           "prijs": 9.49,
           "verschil": 0.5,
+          "fulfilment": "FBR"
+        },
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.66,
+          "verschil": 0.33,
           "fulfilment": "FBR"
         }
       ]
@@ -416,23 +571,6 @@
       "product": "8720938379260",
       "ean": "8720938379260",
       "offerId": "6a0f67e6-47f9-4c20-b0f0-6b03d8e8b73e",
-      "eigenPrijs": 15.95,
-      "laagsteConcurrent": 15.49,
-      "verschil": 0.46,
-      "concurrenten": [
-        {
-          "retailerNaam": "Bliksma Retail B.V.",
-          "retailerId": "1840300",
-          "prijs": 15.49,
-          "verschil": 0.46,
-          "fulfilment": "FBR"
-        }
-      ]
-    },
-    {
-      "product": "8720938379253",
-      "ean": "8720938379253",
-      "offerId": "958234b8-1a58-4893-b64b-29cb4847a23d",
       "eigenPrijs": 15.95,
       "laagsteConcurrent": 15.49,
       "verschil": 0.46,
@@ -515,18 +653,18 @@
       ]
     },
     {
-      "product": "5414666001557",
-      "ean": "5414666001557",
-      "offerId": "8137feb1-3eab-37ad-e053-828b620afc45",
-      "eigenPrijs": 10.5,
-      "laagsteConcurrent": 10.16,
-      "verschil": 0.34,
+      "product": "8721349102706",
+      "ean": "8721349102706",
+      "offerId": "60ae84a0-99ef-4aca-b371-dadcc3f0bb29",
+      "eigenPrijs": 10.39,
+      "laagsteConcurrent": 10,
+      "verschil": 0.39,
       "concurrenten": [
         {
-          "retailerNaam": "1860019",
-          "retailerId": "1860019",
-          "prijs": 10.16,
-          "verschil": 0.34,
+          "retailerNaam": "Dorsh",
+          "retailerId": "1556816",
+          "prijs": 10,
+          "verschil": 0.39,
           "fulfilment": "FBR"
         }
       ]
@@ -535,15 +673,15 @@
       "product": "6291012002739",
       "ean": "6291012002739",
       "offerId": "a96ce93f-ac52-4092-b389-e5f2330e46da",
-      "eigenPrijs": 15.45,
-      "laagsteConcurrent": 15.25,
-      "verschil": 0.2,
+      "eigenPrijs": 15.25,
+      "laagsteConcurrent": 14.95,
+      "verschil": 0.3,
       "concurrenten": [
         {
           "retailerNaam": "1848562",
           "retailerId": "1848562",
-          "prijs": 15.25,
-          "verschil": 0.2,
+          "prijs": 14.95,
+          "verschil": 0.3,
           "fulfilment": "FBR"
         }
       ]
@@ -560,6 +698,57 @@
           "retailerNaam": "Drogisterijplus.nl",
           "retailerId": "991185",
           "prijs": 9.8,
+          "verschil": 0.1,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
+      "product": "8715658997443",
+      "ean": "8715658997443",
+      "offerId": "9383cdd3-3b3d-1a10-e053-3c82010a5c8d",
+      "eigenPrijs": 9.99,
+      "laagsteConcurrent": 9.89,
+      "verschil": 0.1,
+      "concurrenten": [
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.89,
+          "verschil": 0.1,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
+      "product": "8715658370420",
+      "ean": "8715658370420",
+      "offerId": "3fd49f3f-25e5-4f09-8db4-68f7b9a443da",
+      "eigenPrijs": 9.99,
+      "laagsteConcurrent": 9.89,
+      "verschil": 0.1,
+      "concurrenten": [
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.89,
+          "verschil": 0.1,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
+      "product": "8715658370512",
+      "ean": "8715658370512",
+      "offerId": "50ffa45a-7ca9-4140-8bba-c49a96b9b452",
+      "eigenPrijs": 9.99,
+      "laagsteConcurrent": 9.89,
+      "verschil": 0.1,
+      "concurrenten": [
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.89,
           "verschil": 0.1,
           "fulfilment": "FBR"
         }
@@ -583,6 +772,74 @@
       ]
     },
     {
+      "product": "8715658380030",
+      "ean": "8715658380030",
+      "offerId": "11e0d0ff-1d13-47a5-ab64-317919f32bf1",
+      "eigenPrijs": 9.99,
+      "laagsteConcurrent": 9.89,
+      "verschil": 0.1,
+      "concurrenten": [
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.89,
+          "verschil": 0.1,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
+      "product": "8715658380801",
+      "ean": "8715658380801",
+      "offerId": "8e3710ca-2d4b-439f-84ee-97f8d4637000",
+      "eigenPrijs": 9.99,
+      "laagsteConcurrent": 9.89,
+      "verschil": 0.1,
+      "concurrenten": [
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.89,
+          "verschil": 0.1,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
+      "product": "8715658380818",
+      "ean": "8715658380818",
+      "offerId": "5a238c64-335f-4aa3-a3db-87d69fba809f",
+      "eigenPrijs": 9.99,
+      "laagsteConcurrent": 9.89,
+      "verschil": 0.1,
+      "concurrenten": [
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.89,
+          "verschil": 0.1,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
+      "product": "8715658370093",
+      "ean": "8715658370093",
+      "offerId": "23c70532-b44d-4dca-9143-2acf3fdbf1f6",
+      "eigenPrijs": 9.99,
+      "laagsteConcurrent": 9.89,
+      "verschil": 0.1,
+      "concurrenten": [
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.89,
+          "verschil": 0.1,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
       "product": "8721349101242",
       "ean": "8721349101242",
       "offerId": "bd39a562-1b58-4c44-8590-67aabedc7be5",
@@ -600,34 +857,85 @@
       ]
     },
     {
-      "product": "8715658009573",
-      "ean": "8715658009573",
-      "offerId": "509efe51-3d3f-4911-b239-0e043824f391",
-      "eigenPrijs": 11.25,
-      "laagsteConcurrent": 11.19,
-      "verschil": 0.06,
+      "product": "8715658998969",
+      "ean": "8715658998969",
+      "offerId": "ddcef045-0526-4e91-9948-5cce71f307c2",
+      "eigenPrijs": 9.99,
+      "laagsteConcurrent": 9.89,
+      "verschil": 0.1,
       "concurrenten": [
         {
-          "retailerNaam": "ParfumDeo.nl",
-          "retailerId": "1757721",
-          "prijs": 11.19,
-          "verschil": 0.06,
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.89,
+          "verschil": 0.1,
           "fulfilment": "FBR"
         }
       ]
     },
     {
-      "product": "8715658350941",
-      "ean": "8715658350941",
-      "offerId": "ded7a2a0-7bc7-4fe3-88a2-b1ede4335916",
-      "eigenPrijs": 39.95,
-      "laagsteConcurrent": 39.95,
+      "product": "8715658998464",
+      "ean": "8715658998464",
+      "offerId": "ee71e46e-27eb-4a35-b955-01ff5b7dd975",
+      "eigenPrijs": 9.99,
+      "laagsteConcurrent": 9.89,
+      "verschil": 0.1,
+      "concurrenten": [
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.89,
+          "verschil": 0.1,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
+      "product": "5414666001953",
+      "ean": "5414666001953",
+      "offerId": "8137feb2-4bb6-37ad-e053-828b620afc45",
+      "eigenPrijs": 9.99,
+      "laagsteConcurrent": 9.89,
+      "verschil": 0.1,
+      "concurrenten": [
+        {
+          "retailerNaam": "KoopjesDrogisterij NL ",
+          "retailerId": "1804419",
+          "prijs": 9.89,
+          "verschil": 0.1,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
+      "product": "8719214759162",
+      "ean": "8719214759162",
+      "offerId": "e93e8b1e-c5c2-4963-b7d0-c1a335035ed3",
+      "eigenPrijs": 10.99,
+      "laagsteConcurrent": 10.9,
+      "verschil": 0.09,
+      "concurrenten": [
+        {
+          "retailerNaam": "TM BOOKS",
+          "retailerId": "1715463",
+          "prijs": 10.9,
+          "verschil": 0.09,
+          "fulfilment": "FBR"
+        }
+      ]
+    },
+    {
+      "product": "8721055499435",
+      "ean": "8721055499435",
+      "offerId": "6d68b37e-7014-49cc-89c2-3172d722b2af",
+      "eigenPrijs": 12.99,
+      "laagsteConcurrent": 12.99,
       "verschil": 0,
       "concurrenten": [
         {
-          "retailerNaam": "Parfum Styling Company Europe ",
-          "retailerId": "1020534",
-          "prijs": 39.95,
+          "retailerNaam": "1570622",
+          "retailerId": "1570622",
+          "prijs": 12.99,
           "verschil": 0,
           "fulfilment": "FBR"
         }
@@ -644,10 +952,10 @@
       "marge": null
     },
     {
-      "product": "6151020798751",
-      "ean": "6151020798751",
-      "offerId": "58926116-b40f-4763-85f5-d4b2d888ff51",
-      "eigenPrijs": 15.95,
+      "product": "8718421830046",
+      "ean": "8718421830046",
+      "offerId": "f040253b-3ccb-49c4-a0d4-eee38c3fced8",
+      "eigenPrijs": 11.99,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -656,8 +964,16 @@
       "ean": "7640158816271",
       "offerId": "af152091-7fb8-4e66-9427-89f932003b42",
       "eigenPrijs": 10.49,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.87
+      "dichtstbijzijneConcurrent": 10.71,
+      "marge": 0.22
+    },
+    {
+      "product": "6151020798751",
+      "ean": "6151020798751",
+      "offerId": "58926116-b40f-4763-85f5-d4b2d888ff51",
+      "eigenPrijs": 15.95,
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
     },
     {
       "product": "8721055494386",
@@ -676,12 +992,12 @@
       "marge": null
     },
     {
-      "product": "8715658360988",
-      "ean": "8715658360988",
-      "offerId": "6f21a44a-c4c5-4dbe-9a29-dc8858a90013",
+      "product": "8719214759612",
+      "ean": "8719214759612",
+      "offerId": "657fdc04-ae6c-417e-8c09-d614ca50d9bd",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "dichtstbijzijneConcurrent": 15.2,
+      "marge": 0.25
     },
     {
       "product": "8715658400769",
@@ -690,6 +1006,14 @@
       "eigenPrijs": 17.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
+    },
+    {
+      "product": "8721055498292",
+      "ean": "8721055498292",
+      "offerId": "e5cb2040-a3c6-4e35-a6cc-e19838fffd6d",
+      "eigenPrijs": 10.99,
+      "dichtstbijzijneConcurrent": 11.45,
+      "marge": 0.46
     },
     {
       "product": "6151020667699",
@@ -708,6 +1032,22 @@
       "marge": null
     },
     {
+      "product": "8715658360988",
+      "ean": "8715658360988",
+      "offerId": "6f21a44a-c4c5-4dbe-9a29-dc8858a90013",
+      "eigenPrijs": 14.95,
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
+    },
+    {
+      "product": "8721055492689",
+      "ean": "8721055492689",
+      "offerId": "1bdaf632-40e3-460d-b28e-04333c1ea365",
+      "eigenPrijs": 6.99,
+      "dichtstbijzijneConcurrent": 10.49,
+      "marge": 3.5
+    },
+    {
       "product": "6151016584573",
       "ean": "6151016584573",
       "offerId": "0c931035-0af7-4fd2-ae72-a2052b6ec451",
@@ -716,12 +1056,12 @@
       "marge": null
     },
     {
-      "product": "8721055492528",
-      "ean": "8721055492528",
-      "offerId": "4629e7b9-1844-4e9f-a52c-cd7796e9e2ec",
+      "product": "8721055492917",
+      "ean": "8721055492917",
+      "offerId": "b2f8f40c-ab1f-42a1-9de2-525fb6432dc5",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6151030387365",
@@ -756,6 +1096,14 @@
       "marge": null
     },
     {
+      "product": "8721055492634",
+      "ean": "8721055492634",
+      "offerId": "3a1c460c-bcfe-4f61-8dd5-8d45aff04b9f",
+      "eigenPrijs": 6.99,
+      "dichtstbijzijneConcurrent": 10.49,
+      "marge": 3.5
+    },
+    {
       "product": "8720938379352",
       "ean": "8720938379352",
       "offerId": "f83267f1-2d04-468f-8606-1661c3ff80c5",
@@ -772,6 +1120,14 @@
       "marge": null
     },
     {
+      "product": "8715658390923",
+      "ean": "8715658390923",
+      "offerId": "5e02fd9f-5b5f-4c16-8fc5-98f1689a14dc",
+      "eigenPrijs": 15.95,
+      "dichtstbijzijneConcurrent": 15.95,
+      "marge": 0
+    },
+    {
       "product": "8719214754594",
       "ean": "8719214754594",
       "offerId": "1cb33ca5-4dad-4f2c-b949-8753a05476fb",
@@ -784,6 +1140,14 @@
       "ean": "8721055499381",
       "offerId": "754a4ff6-26ad-43fb-a40d-b62498065499",
       "eigenPrijs": 14.95,
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
+    },
+    {
+      "product": "6151038762737",
+      "ean": "6151038762737",
+      "offerId": "69d5502b-9c6f-43db-85b4-c87a346cf5bb",
+      "eigenPrijs": 15.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -812,6 +1176,14 @@
       "marge": 0.05
     },
     {
+      "product": "6151039153114",
+      "ean": "6151039153114",
+      "offerId": "c84fb11d-78fc-45c0-8caf-10abeb540dae",
+      "eigenPrijs": 16.96,
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
+    },
+    {
       "product": "7640158816059",
       "ean": "7640158816059",
       "offerId": "558046dd-8e23-4090-8f83-4bd4dc9642dd",
@@ -820,36 +1192,20 @@
       "marge": 0.1
     },
     {
-      "product": "8715658401599",
-      "ean": "8715658401599",
-      "offerId": "96e33631-00de-4e40-bc52-d561fd56accd",
-      "eigenPrijs": 15.95,
-      "dichtstbijzijneConcurrent": 15.95,
-      "marge": 0
-    },
-    {
-      "product": "8715658401827",
-      "ean": "8715658401827",
-      "offerId": "6163d587-4950-41a8-ba3c-9366d1add34b",
-      "eigenPrijs": 15.95,
-      "dichtstbijzijneConcurrent": 15.95,
-      "marge": 0
-    },
-    {
       "product": "7640158816899",
       "ean": "7640158816899",
       "offerId": "c5e81c12-ffa2-4bd1-9c76-de038f4df694",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
-      "product": "8715658390923",
-      "ean": "8715658390923",
-      "offerId": "5e02fd9f-5b5f-4c16-8fc5-98f1689a14dc",
-      "eigenPrijs": 15.95,
-      "dichtstbijzijneConcurrent": 15.95,
-      "marge": 0
+      "product": "8718421830053",
+      "ean": "8718421830053",
+      "offerId": "9bbb33f1-757d-4a7d-b2d8-8e0242159ed1",
+      "eigenPrijs": 11.9,
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
     },
     {
       "product": "8715658998679",
@@ -868,25 +1224,33 @@
       "marge": 0
     },
     {
-      "product": "8721055496519",
-      "ean": "8721055496519",
-      "offerId": "e63eff60-f563-4bbe-b3cf-2326c9b42e25",
-      "eigenPrijs": 9.95,
-      "dichtstbijzijneConcurrent": 9.95,
-      "marge": 0
+      "product": "7640158817469",
+      "ean": "7640158817469",
+      "offerId": "353451a4-6e7e-469a-b253-7074edff694f",
+      "eigenPrijs": 6.99,
+      "dichtstbijzijneConcurrent": 10.49,
+      "marge": 3.5
+    },
+    {
+      "product": "7640158817476",
+      "ean": "7640158817476",
+      "offerId": "d46ce34b-7cfc-4990-96bc-07578bdd35c2",
+      "eigenPrijs": 6.99,
+      "dichtstbijzijneConcurrent": 10.49,
+      "marge": 3.5
+    },
+    {
+      "product": "8721055492665",
+      "ean": "8721055492665",
+      "offerId": "e5b01029-7151-4019-82aa-108797c8c202",
+      "eigenPrijs": 6.99,
+      "dichtstbijzijneConcurrent": 10.49,
+      "marge": 3.5
     },
     {
       "product": "8715658400585",
       "ean": "8715658400585",
       "offerId": "53755a5a-ac91-406d-869d-63447b807ab0",
-      "eigenPrijs": 15.95,
-      "dichtstbijzijneConcurrent": 15.95,
-      "marge": 0
-    },
-    {
-      "product": "8715658969594",
-      "ean": "8715658969594",
-      "offerId": "9bb6ec23-12d6-cf82-e053-4782010af97e",
       "eigenPrijs": 15.95,
       "dichtstbijzijneConcurrent": 15.95,
       "marge": 0
@@ -905,14 +1269,6 @@
       "offerId": "62446c04-3c60-4a35-b863-dfad38357e16",
       "eigenPrijs": 9.95,
       "dichtstbijzijneConcurrent": 9.95,
-      "marge": 0
-    },
-    {
-      "product": "8715658390053",
-      "ean": "8715658390053",
-      "offerId": "9bb6def7-4067-be35-e053-4782010aec2c",
-      "eigenPrijs": 15.95,
-      "dichtstbijzijneConcurrent": 15.95,
       "marge": 0
     },
     {
@@ -956,18 +1312,34 @@
       "marge": 0
     },
     {
+      "product": "8715658390053",
+      "ean": "8715658390053",
+      "offerId": "9bb6def7-4067-be35-e053-4782010aec2c",
+      "eigenPrijs": 15.95,
+      "dichtstbijzijneConcurrent": 15.95,
+      "marge": 0
+    },
+    {
       "product": "8721055491804",
       "ean": "8721055491804",
       "offerId": "61a85aca-55ba-4b88-b1a6-b8ca3e99ed13",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
+    },
+    {
+      "product": "7640158817445",
+      "ean": "7640158817445",
+      "offerId": "0f88566f-43a0-48eb-af6f-c65ef7fe88e2",
+      "eigenPrijs": 6.75,
+      "dichtstbijzijneConcurrent": 7.39,
+      "marge": 0.64
     },
     {
       "product": "8719214753306",
       "ean": "8719214753306",
       "offerId": "ba702657-dd7d-40d5-9939-2defe2340141",
-      "eigenPrijs": 15.95,
+      "eigenPrijs": 16.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -978,6 +1350,14 @@
       "eigenPrijs": 8.49,
       "dichtstbijzijneConcurrent": 9.02,
       "marge": 0.53
+    },
+    {
+      "product": "8715658969594",
+      "ean": "8715658969594",
+      "offerId": "9bb6ec23-12d6-cf82-e053-4782010af97e",
+      "eigenPrijs": 15.95,
+      "dichtstbijzijneConcurrent": 15.95,
+      "marge": 0
     },
     {
       "product": "6151038377351",
@@ -1004,14 +1384,6 @@
       "marge": null
     },
     {
-      "product": "8721055498292",
-      "ean": "8721055498292",
-      "offerId": "e5cb2040-a3c6-4e35-a6cc-e19838fffd6d",
-      "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 11.45,
-      "marge": 1.46
-    },
-    {
       "product": "8721055493327",
       "ean": "8721055493327",
       "offerId": "d5fc9ae0-1bc8-4cc7-8a89-6c9afd14970a",
@@ -1020,25 +1392,17 @@
       "marge": 14
     },
     {
-      "product": "8719214757441",
-      "ean": "8719214757441",
-      "offerId": "a35640b4-463d-480a-b397-7235d082f3ca",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
+      "product": "8715658390237",
+      "ean": "8715658390237",
+      "offerId": "9bcbf381-41f1-16b4-e053-4782010a671b",
+      "eigenPrijs": 14.95,
+      "dichtstbijzijneConcurrent": 15.95,
+      "marge": 1
     },
     {
-      "product": "8721349108296",
-      "ean": "8721349108296",
-      "offerId": "932bc95e-63e0-487b-bd31-c34c5c1f7dbe",
-      "eigenPrijs": 35.95,
-      "dichtstbijzijneConcurrent": 44.2,
-      "marge": 8.25
-    },
-    {
-      "product": "8715658401483",
-      "ean": "8715658401483",
-      "offerId": "be46a66a-0eaa-4c86-a855-f4d9436403ff",
+      "product": "8715658401599",
+      "ean": "8715658401599",
+      "offerId": "96e33631-00de-4e40-bc52-d561fd56accd",
       "eigenPrijs": 15.95,
       "dichtstbijzijneConcurrent": 15.95,
       "marge": 0
@@ -1052,14 +1416,6 @@
       "marge": null
     },
     {
-      "product": "8715658201601",
-      "ean": "8715658201601",
-      "offerId": "ed188c60-05bb-4929-bf12-4f1f65b1c44f",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
-    },
-    {
       "product": "8715658201595",
       "ean": "8715658201595",
       "offerId": "062c8855-805f-4598-abc7-bc20ca5a885e",
@@ -1068,12 +1424,36 @@
       "marge": null
     },
     {
-      "product": "8721055492917",
-      "ean": "8721055492917",
-      "offerId": "b2f8f40c-ab1f-42a1-9de2-525fb6432dc5",
-      "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "product": "8721055492528",
+      "ean": "8721055492528",
+      "offerId": "4629e7b9-1844-4e9f-a52c-cd7796e9e2ec",
+      "eigenPrijs": 14.95,
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
+    },
+    {
+      "product": "7640158817490",
+      "ean": "7640158817490",
+      "offerId": "8aace79f-7927-4ffb-8eb0-cb93c19761ff",
+      "eigenPrijs": 6.99,
+      "dichtstbijzijneConcurrent": 7.4,
+      "marge": 0.41
+    },
+    {
+      "product": "7640158817452",
+      "ean": "7640158817452",
+      "offerId": "e2c79cdb-3ec9-430e-a3da-956093d385dd",
+      "eigenPrijs": 6.99,
+      "dichtstbijzijneConcurrent": 10.49,
+      "marge": 3.5
+    },
+    {
+      "product": "8721055492979",
+      "ean": "8721055492979",
+      "offerId": "af130218-567c-4e67-9980-4015049c122c",
+      "eigenPrijs": 35.95,
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
     },
     {
       "product": "8715658390251",
@@ -1082,14 +1462,6 @@
       "eigenPrijs": 15.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
-    },
-    {
-      "product": "8719214757465",
-      "ean": "8719214757465",
-      "offerId": "37caa719-57b4-41ae-976d-c9296d9d96e3",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
     },
     {
       "product": "6151030588595",
@@ -1103,17 +1475,25 @@
       "product": "6291012873902",
       "ean": "6291012873902",
       "offerId": "64fde5ef-0899-400b-a325-4a11be21090d",
-      "eigenPrijs": 10.99,
+      "eigenPrijs": 11.25,
       "dichtstbijzijneConcurrent": 11.5,
-      "marge": 0.51
+      "marge": 0.25
     },
     {
-      "product": "8721055495741",
-      "ean": "8721055495741",
-      "offerId": "9e582c85-63d0-4212-9251-e59b0cef23ed",
-      "eigenPrijs": 17.5,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "product": "8715658201601",
+      "ean": "8715658201601",
+      "offerId": "ed188c60-05bb-4929-bf12-4f1f65b1c44f",
+      "eigenPrijs": 9.75,
+      "dichtstbijzijneConcurrent": 9.95,
+      "marge": 0.2
+    },
+    {
+      "product": "8721055496519",
+      "ean": "8721055496519",
+      "offerId": "e63eff60-f563-4bbe-b3cf-2326c9b42e25",
+      "eigenPrijs": 9.95,
+      "dichtstbijzijneConcurrent": 9.95,
+      "marge": 0
     },
     {
       "product": "8721055494850",
@@ -1136,14 +1516,22 @@
       "ean": "8715658008354",
       "offerId": "e9e52e6b-bc05-43f9-b837-6fb18bea398d",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6151019160187",
       "ean": "6151019160187",
       "offerId": "e1a40d8e-cb0a-456b-8ca8-fd39f31a090a",
       "eigenPrijs": 15.95,
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
+    },
+    {
+      "product": "8721055495741",
+      "ean": "8721055495741",
+      "offerId": "9e582c85-63d0-4212-9251-e59b0cef23ed",
+      "eigenPrijs": 17.5,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -1204,14 +1592,6 @@
       "marge": null
     },
     {
-      "product": "8715658390237",
-      "ean": "8715658390237",
-      "offerId": "9bcbf381-41f1-16b4-e053-4782010a671b",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 15.95,
-      "marge": 1
-    },
-    {
       "product": "6151037425473",
       "ean": "6151037425473",
       "offerId": "335c23cb-c837-481e-afc3-5ab52a762a46",
@@ -1231,17 +1611,17 @@
       "product": "8715658201625",
       "ean": "8715658201625",
       "offerId": "b290d320-fe5b-402e-aa56-0452f8571d47",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "eigenPrijs": 10.99,
+      "dichtstbijzijneConcurrent": 11.95,
+      "marge": 0.96
     },
     {
       "product": "8719214750770",
       "ean": "8719214750770",
       "offerId": "a0a20555-9399-e064-e053-4782010a353e",
-      "eigenPrijs": 7.95,
-      "dichtstbijzijneConcurrent": 10.3,
-      "marge": 2.35
+      "eigenPrijs": 8.75,
+      "dichtstbijzijneConcurrent": 9.2,
+      "marge": 0.45
     },
     {
       "product": "6151019059092",
@@ -1255,17 +1635,17 @@
       "product": "8721055499282",
       "ean": "8721055499282",
       "offerId": "a50603f4-5404-4839-9b32-545f0a04ff2f",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 19.99,
-      "marge": 5.04
+      "eigenPrijs": 15.95,
+      "dichtstbijzijneConcurrent": 21.49,
+      "marge": 5.54
     },
     {
-      "product": "8715658370062",
-      "ean": "8715658370062",
-      "offerId": "9acc78b8-72d7-4a7d-85d0-def1f64abbe1",
-      "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 11.96
+      "product": "8721349108296",
+      "ean": "8721349108296",
+      "offerId": "932bc95e-63e0-487b-bd31-c34c5c1f7dbe",
+      "eigenPrijs": 35.95,
+      "dichtstbijzijneConcurrent": 44.2,
+      "marge": 8.25
     },
     {
       "product": "6151016641641",
@@ -1276,20 +1656,28 @@
       "marge": null
     },
     {
-      "product": "8721055492979",
-      "ean": "8721055492979",
-      "offerId": "af130218-567c-4e67-9980-4015049c122c",
-      "eigenPrijs": 35.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "product": "8721055492641",
+      "ean": "8721055492641",
+      "offerId": "4407f3d3-063c-4030-b4ef-78b5542989dc",
+      "eigenPrijs": 7.95,
+      "dichtstbijzijneConcurrent": 10.49,
+      "marge": 2.54
     },
     {
       "product": "8721055499619",
       "ean": "8721055499619",
       "offerId": "3756d013-52fb-43b5-b82d-27ffb9cf28fe",
-      "eigenPrijs": 16.95,
+      "eigenPrijs": 18.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
+    },
+    {
+      "product": "8721055492672",
+      "ean": "8721055492672",
+      "offerId": "1d31cd5c-b9e3-4b0f-8730-c04e378fbf2d",
+      "eigenPrijs": 6.99,
+      "dichtstbijzijneConcurrent": 10.49,
+      "marge": 3.5
     },
     {
       "product": "6151016494421",
@@ -1298,6 +1686,22 @@
       "eigenPrijs": 15.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
+    },
+    {
+      "product": "7640158817483",
+      "ean": "7640158817483",
+      "offerId": "85d28f50-7699-4428-9c18-4034f35ee1be",
+      "eigenPrijs": 6.99,
+      "dichtstbijzijneConcurrent": 7.9,
+      "marge": 0.91
+    },
+    {
+      "product": "8721055492658",
+      "ean": "8721055492658",
+      "offerId": "fe9fb67a-9386-49d9-baf8-5c35f063598b",
+      "eigenPrijs": 6.99,
+      "dichtstbijzijneConcurrent": 10.49,
+      "marge": 3.5
     },
     {
       "product": "6151018289285",
@@ -1314,6 +1718,22 @@
       "eigenPrijs": 15.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
+    },
+    {
+      "product": "8715658401827",
+      "ean": "8715658401827",
+      "offerId": "6163d587-4950-41a8-ba3c-9366d1add34b",
+      "eigenPrijs": 15.95,
+      "dichtstbijzijneConcurrent": 15.95,
+      "marge": 0
+    },
+    {
+      "product": "8715658401483",
+      "ean": "8715658401483",
+      "offerId": "be46a66a-0eaa-4c86-a855-f4d9436403ff",
+      "eigenPrijs": 15.95,
+      "dichtstbijzijneConcurrent": 15.95,
+      "marge": 0
     },
     {
       "product": "8715658998631",
@@ -1343,17 +1763,17 @@
       "product": "7640158817322",
       "ean": "7640158817322",
       "offerId": "e29cb0e1-2954-4d95-a75e-4884d3472b91",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.67
+      "eigenPrijs": 9.99,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.71
     },
     {
       "product": "8715658350255",
       "ean": "8715658350255",
       "offerId": "a547694a-6def-0bd8-e053-4782010ab2f9",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "5414666015844",
@@ -1396,14 +1816,6 @@
       "marge": null
     },
     {
-      "product": "8719214757427",
-      "ean": "8719214757427",
-      "offerId": "6cb94e29-f47d-4cce-8df7-6acedb86cb4c",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
-    },
-    {
       "product": "8715658201632",
       "ean": "8715658201632",
       "offerId": "bd347872-b1b3-47b5-a92a-fb0bc9326c0e",
@@ -1415,9 +1827,9 @@
       "product": "7640158819180",
       "ean": "7640158819180",
       "offerId": "962e1e76-d6b1-497a-b3f1-f609ce837894",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "eigenPrijs": 13.75,
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6.2
     },
     {
       "product": "8715658350262",
@@ -1503,9 +1915,9 @@
       "product": "6013909650621",
       "ean": "6013909650621",
       "offerId": "5848b08d-f5e0-45b7-b9c1-24c1183fc2be",
-      "eigenPrijs": 12.3,
+      "eigenPrijs": 14.5,
       "dichtstbijzijneConcurrent": 14.5,
-      "marge": 2.2
+      "marge": 0
     },
     {
       "product": "8719214757052",
@@ -1591,7 +2003,7 @@
       "product": "8721349104250",
       "ean": "8721349104250",
       "offerId": "d9dca707-3a5c-47b4-802b-900cdb1d44ec",
-      "eigenPrijs": 12.95,
+      "eigenPrijs": 14.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -1631,7 +2043,7 @@
       "product": "8721349104229",
       "ean": "8721349104229",
       "offerId": "c238337f-bc8f-48c5-91a6-7f7d8d192564",
-      "eigenPrijs": 12.95,
+      "eigenPrijs": 13.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -1647,9 +2059,9 @@
       "product": "8721055492313",
       "ean": "8721055492313",
       "offerId": "6b5915fa-8fa6-4941-96aa-461947767674",
-      "eigenPrijs": 11.75,
+      "eigenPrijs": 12.49,
       "dichtstbijzijneConcurrent": 12.5,
-      "marge": 0.75
+      "marge": 0.01
     },
     {
       "product": "8719214756505",
@@ -1680,16 +2092,16 @@
       "ean": "8715658013075",
       "offerId": "abbdcfd9-f471-46f6-8e70-b5df40870493",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "7640158817780",
       "ean": "7640158817780",
       "offerId": "37902b85-03b1-4050-8161-e2b1f8ebd819",
-      "eigenPrijs": 10.45,
+      "eigenPrijs": 10.99,
       "dichtstbijzijneConcurrent": 15.95,
-      "marge": 5.5
+      "marge": 4.96
     },
     {
       "product": "6151027816809",
@@ -1759,9 +2171,9 @@
       "product": "8721349102027",
       "ean": "8721349102027",
       "offerId": "4f21af8e-cf3f-4531-9a8f-a4de651d2084",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "eigenPrijs": 9.99,
+      "dichtstbijzijneConcurrent": 10.75,
+      "marge": 0.76
     },
     {
       "product": "8716516197968",
@@ -1800,32 +2212,32 @@
       "ean": "8719214751197",
       "offerId": "39ee7f7b-0df8-048a-6220-402768ba4500",
       "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.48,
-      "marge": 0.49
+      "dichtstbijzijneConcurrent": 10.37,
+      "marge": 0.38
     },
     {
       "product": "8715658361619",
       "ean": "8715658361619",
       "offerId": "ae30ad1a-f880-434e-8bf2-563dc9ddfffc",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8719214758356",
       "ean": "8719214758356",
       "offerId": "1b812caf-d8a7-4e83-ad55-2c46284b308b",
       "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.75,
-      "marge": 0.76
+      "dichtstbijzijneConcurrent": 10.63,
+      "marge": 0.64
     },
     {
       "product": "8721349102034",
       "ean": "8721349102034",
       "offerId": "d06579ce-4386-4371-84bb-9d57de01d2e3",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "eigenPrijs": 9.99,
+      "dichtstbijzijneConcurrent": 10.75,
+      "marge": 0.76
     },
     {
       "product": "8715658410010",
@@ -1840,16 +2252,16 @@
       "ean": "8721055492832",
       "offerId": "87a439ff-a987-43d4-b1c3-02df41f836e8",
       "eigenPrijs": 15.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 6
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 4
     },
     {
       "product": "8719214753313",
       "ean": "8719214753313",
       "offerId": "e510198d-33d7-4b7a-9761-d5face342a55",
-      "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.75,
-      "marge": 0.76
+      "eigenPrijs": 9.9,
+      "dichtstbijzijneConcurrent": 11.19,
+      "marge": 1.29
     },
     {
       "product": "8715658420064",
@@ -1879,17 +2291,17 @@
       "product": "7640158815670",
       "ean": "7640158815670",
       "offerId": "a3f6065e-574f-444d-8b8e-3f340613f402",
-      "eigenPrijs": 10.45,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.91
+      "eigenPrijs": 9.89,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.81
     },
     {
       "product": "8721055498155",
       "ean": "8721055498155",
       "offerId": "0081ef5a-d04b-4630-91b8-200c1e6eba22",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721349107534",
@@ -1936,24 +2348,24 @@
       "ean": "8721055492726",
       "offerId": "7e6a743c-a919-43a9-a018-da598439320f",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "7640158819234",
       "ean": "7640158819234",
       "offerId": "607f444f-90ba-426d-80e7-9e673d74145b",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "7640158818015",
       "ean": "7640158818015",
       "offerId": "7227b300-adb8-46f0-8a57-061e658ac93b",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 11.37,
-      "marge": 0.68
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.71,
+      "marge": 0.22
     },
     {
       "product": "6151018816849",
@@ -1967,17 +2379,17 @@
       "product": "7640158814888",
       "ean": "7640158814888",
       "offerId": "a3cbf52a-74b1-4b7b-b68f-6552b537b562",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.67
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.21
     },
     {
       "product": "6291012002623",
       "ean": "6291012002623",
       "offerId": "2ec2ea8f-c510-4c73-8f33-ca1c84b27e78",
-      "eigenPrijs": 17.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 0
+      "eigenPrijs": 14.75,
+      "dichtstbijzijneConcurrent": 15.2,
+      "marge": 0.45
     },
     {
       "product": "8715658350125",
@@ -1991,25 +2403,25 @@
       "product": "8721349102041",
       "ean": "8721349102041",
       "offerId": "b86512ff-936a-4152-a314-b6cef6b979b8",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "eigenPrijs": 9.99,
+      "dichtstbijzijneConcurrent": 10.75,
+      "marge": 0.76
     },
     {
       "product": "8721055498131",
       "ean": "8721055498131",
       "offerId": "fa016a10-479d-4225-ba42-cd53d45b1c59",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721349102058",
       "ean": "8721349102058",
       "offerId": "4736c6b7-6d86-42e2-a2c6-8eef7e9c9e1d",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "eigenPrijs": 9.99,
+      "dichtstbijzijneConcurrent": 10.75,
+      "marge": 0.76
     },
     {
       "product": "8715658201557",
@@ -2040,16 +2452,16 @@
       "ean": "8715658002772",
       "offerId": "3ac8ce4e-f602-403c-93b3-50c3a710858e",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721055493983",
       "ean": "8721055493983",
       "offerId": "49ec21d5-3203-4e55-b315-f4d5fd17eec2",
-      "eigenPrijs": 35.95,
-      "dichtstbijzijneConcurrent": 44.2,
-      "marge": 8.25
+      "eigenPrijs": 33.95,
+      "dichtstbijzijneConcurrent": 34.95,
+      "marge": 1
     },
     {
       "product": "8715658420200",
@@ -2063,7 +2475,7 @@
       "product": "8715658420071",
       "ean": "8715658420071",
       "offerId": "fdbd683e-5fb4-4bf0-bf26-1d7c612f18d4",
-      "eigenPrijs": 17.95,
+      "eigenPrijs": 19.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -2079,25 +2491,25 @@
       "product": "8721055492207",
       "ean": "8721055492207",
       "offerId": "ff35c921-b731-4167-9eb3-25cf97f141d6",
-      "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "eigenPrijs": 15.95,
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 4
     },
     {
       "product": "8718421831425",
       "ean": "8718421831425",
       "offerId": "819d13c1-e716-7437-e053-828b620a4314",
       "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.6,
-      "marge": 0.61
+      "dichtstbijzijneConcurrent": 10.58,
+      "marge": 0.59
     },
     {
       "product": "8715658420217",
       "ean": "8715658420217",
       "offerId": "4d531770-5095-433e-a2a6-ad4e97a864da",
       "eigenPrijs": 17.95,
-      "dichtstbijzijneConcurrent": 18.25,
-      "marge": 0.3
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
     },
     {
       "product": "8721055495550",
@@ -2128,8 +2540,8 @@
       "ean": "8715658012948",
       "offerId": "01cb8231-9520-4895-b8ee-bb4c8fd2aae8",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8719214753009",
@@ -2172,14 +2584,6 @@
       "marge": 0
     },
     {
-      "product": "6151037260227",
-      "ean": "6151037260227",
-      "offerId": "f8ae3702-a637-46c8-a58c-69700e86ac66",
-      "eigenPrijs": 35.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
-    },
-    {
       "product": "8715658012450",
       "ean": "8715658012450",
       "offerId": "e93c0f19-7e54-440c-9a9f-e93eaefaf02d",
@@ -2199,9 +2603,9 @@
       "product": "7640158819203",
       "ean": "7640158819203",
       "offerId": "4db95935-434a-47d9-ac55-bf9103754679",
-      "eigenPrijs": 14.95,
+      "eigenPrijs": 13.75,
       "dichtstbijzijneConcurrent": 14.99,
-      "marge": 0.04
+      "marge": 1.24
     },
     {
       "product": "8715658391104",
@@ -2288,8 +2692,8 @@
       "ean": "7640158816424",
       "offerId": "6f1ce365-8967-4fdf-9f78-ccbbaec35d98",
       "eigenPrijs": 10.49,
-      "dichtstbijzijneConcurrent": 12.25,
-      "marge": 1.76
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.21
     },
     {
       "product": "8715658009245",
@@ -2344,8 +2748,8 @@
       "ean": "8721055494300",
       "offerId": "810731cb-014d-42a5-a00b-3468ba551eeb",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8715658350460",
@@ -2439,7 +2843,7 @@
       "product": "8721055495567",
       "ean": "8721055495567",
       "offerId": "e996a30d-dedd-4044-95cc-8410ec42b550",
-      "eigenPrijs": 12.4,
+      "eigenPrijs": 14.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -2460,14 +2864,6 @@
       "marge": 0
     },
     {
-      "product": "6291012004955",
-      "ean": "6291012004955",
-      "offerId": "c82dccd1-035f-4762-af92-22cd5ba94511",
-      "eigenPrijs": 14.75,
-      "dichtstbijzijneConcurrent": 15.49,
-      "marge": 0.74
-    },
-    {
       "product": "6291012002616",
       "ean": "6291012002616",
       "offerId": "36579bf0-9ea6-45e9-ba2b-b26e2cc7a615",
@@ -2479,17 +2875,9 @@
       "product": "6291012002661",
       "ean": "6291012002661",
       "offerId": "c9450ff9-956a-4067-abd2-99f305f072f3",
-      "eigenPrijs": 17.95,
-      "dichtstbijzijneConcurrent": 26.95,
-      "marge": 9
-    },
-    {
-      "product": "8719214757373",
-      "ean": "8719214757373",
-      "offerId": "f7e13fef-ca47-4c99-b67f-c141bb06733d",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
+      "eigenPrijs": 14.75,
+      "dichtstbijzijneConcurrent": 15.26,
+      "marge": 0.51
     },
     {
       "product": "6151018411495",
@@ -2540,6 +2928,14 @@
       "marge": null
     },
     {
+      "product": "8715658380931",
+      "ean": "8715658380931",
+      "offerId": "cff333b6-5227-4059-8ac1-d3757f370627",
+      "eigenPrijs": 9.99,
+      "dichtstbijzijneConcurrent": 16,
+      "marge": 6.01
+    },
+    {
       "product": "8719214751661",
       "ean": "8719214751661",
       "offerId": "b4477362-4aec-eacf-8330-df7e68ba4510",
@@ -2552,8 +2948,8 @@
       "ean": "8715658360971",
       "offerId": "d8b3df11-1a2b-4f45-a653-701ad04e64ab",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8719214756499",
@@ -2576,8 +2972,8 @@
       "ean": "8715658361473",
       "offerId": "42401140-0c76-4bad-aa3f-76c1b4e402e8",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6151021328322",
@@ -2591,9 +2987,9 @@
       "product": "7640158817216",
       "ean": "7640158817216",
       "offerId": "f3036602-66d9-4216-bd18-dee481fbaa18",
-      "eigenPrijs": 16.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "eigenPrijs": 16.49,
+      "dichtstbijzijneConcurrent": 17.2,
+      "marge": 0.71
     },
     {
       "product": "6291012005518",
@@ -2616,16 +3012,16 @@
       "ean": "8721055494324",
       "offerId": "ff63fb85-80cf-428e-bf83-3d2f4c60d6fb",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8721055493303",
       "ean": "8721055493303",
       "offerId": "d7b3ae01-1a52-430a-bf6b-5dde7f18677d",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8715658370161",
@@ -2680,8 +3076,8 @@
       "ean": "8715658330004",
       "offerId": "88f95613-b90e-4196-acb2-275da0cfc02b",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6291012875807",
@@ -2711,9 +3107,9 @@
       "product": "8721055490012",
       "ean": "8721055490012",
       "offerId": "370853d4-8027-402c-83d2-630287b8cf7d",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 11.37,
-      "marge": 0.68
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.71,
+      "marge": 0.22
     },
     {
       "product": "8715658008576",
@@ -2735,33 +3131,33 @@
       "product": "7640158815021",
       "ean": "7640158815021",
       "offerId": "28df36c5-fed1-45e6-b17d-d7285215766a",
-      "eigenPrijs": 10.45,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.91
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.21
     },
     {
       "product": "8715658370154",
       "ean": "8715658370154",
       "offerId": "6b1278d7-2d5b-4e9d-b705-ed387eeea7a1",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721055492795",
       "ean": "8721055492795",
       "offerId": "fff6b7a9-5310-46b6-ba77-57f6b2dc9df8",
-      "eigenPrijs": 11.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 10
+      "eigenPrijs": 12.75,
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 7.2
     },
     {
       "product": "8721055491378",
       "ean": "8721055491378",
       "offerId": "58f2c239-aaa7-4fb1-b071-64487210176c",
-      "eigenPrijs": 12.25,
+      "eigenPrijs": 12.75,
       "dichtstbijzijneConcurrent": 14.79,
-      "marge": 2.54
+      "marge": 2.04
     },
     {
       "product": "6151029534541",
@@ -2783,7 +3179,7 @@
       "product": "8721055499992",
       "ean": "8721055499992",
       "offerId": "d8424022-790c-448c-a5dd-a6906f312800",
-      "eigenPrijs": 18.95,
+      "eigenPrijs": 19.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -2799,9 +3195,9 @@
       "product": "8719214759193",
       "ean": "8719214759193",
       "offerId": "77177357-7c54-4266-b7ec-5388f714b49e",
-      "eigenPrijs": 8.65,
-      "dichtstbijzijneConcurrent": 13,
-      "marge": 4.35
+      "eigenPrijs": 10.99,
+      "dichtstbijzijneConcurrent": 11,
+      "marge": 0.01
     },
     {
       "product": "8715658390565",
@@ -2823,7 +3219,7 @@
       "product": "8721349104243",
       "ean": "8721349104243",
       "offerId": "277391bd-0c69-4950-9f58-796c0eaa905b",
-      "eigenPrijs": 12.95,
+      "eigenPrijs": 13.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -2876,14 +3272,6 @@
       "marge": 1
     },
     {
-      "product": "8715658997443",
-      "ean": "8715658997443",
-      "offerId": "9383cdd3-3b3d-1a10-e053-3c82010a5c8d",
-      "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.53,
-      "marge": 0.54
-    },
-    {
       "product": "8721055498469",
       "ean": "8721055498469",
       "offerId": "8a3e2730-2363-4449-8d7b-cb8b4585d9b0",
@@ -2895,9 +3283,9 @@
       "product": "7640158814987",
       "ean": "7640158814987",
       "offerId": "e339feff-a2b2-4bfb-bcbc-8b946c9e928b",
-      "eigenPrijs": 10.45,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.91
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.21
     },
     {
       "product": "8715658390350",
@@ -2952,8 +3340,8 @@
       "ean": "6291012877818",
       "offerId": "19a1ad83-6931-44cd-823f-dbf0841ab1eb",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "7640158818763",
@@ -3064,8 +3452,8 @@
       "ean": "8715658361428",
       "offerId": "d68e632d-e30f-43b6-be99-4c0f1ddd41c2",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6291012005099",
@@ -3116,14 +3504,6 @@
       "marge": 0
     },
     {
-      "product": "8719214757502",
-      "ean": "8719214757502",
-      "offerId": "e9104efd-db0e-49fd-804d-401490c81ce2",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
-    },
-    {
       "product": "6151020491430",
       "ean": "6151020491430",
       "offerId": "0e58264f-f090-44f4-a588-d1f75c89e69e",
@@ -3144,8 +3524,8 @@
       "ean": "8715658998563",
       "offerId": "328d849f-b6a8-4d72-94c4-7d3ab82d9800",
       "eigenPrijs": 11.99,
-      "dichtstbijzijneConcurrent": 12.19,
-      "marge": 0.2
+      "dichtstbijzijneConcurrent": 13.89,
+      "marge": 1.9
     },
     {
       "product": "6151032355362",
@@ -3168,8 +3548,8 @@
       "ean": "8721055493334",
       "offerId": "be7b2a9a-80f3-4a2c-a9ea-58cb8c5713c0",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8721349104335",
@@ -3200,8 +3580,8 @@
       "ean": "8719214750053",
       "offerId": "f63253cb-c89c-4f21-9259-85deda158f47",
       "eigenPrijs": 12.5,
-      "dichtstbijzijneConcurrent": 12.5,
-      "marge": 0
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
     },
     {
       "product": "8721055492320",
@@ -3224,8 +3604,8 @@
       "ean": "8719214750848",
       "offerId": "3e0ebef2-108a-4bd2-8cde-3484545efea4",
       "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.3,
-      "marge": 0.31
+      "dichtstbijzijneConcurrent": 10.1,
+      "marge": 0.11
     },
     {
       "product": "8715658410171",
@@ -3247,17 +3627,9 @@
       "product": "8721055492283",
       "ean": "8721055492283",
       "offerId": "7bbdd32b-ec50-40c8-8885-720e750b8e07",
-      "eigenPrijs": 13.95,
+      "eigenPrijs": 14.49,
       "dichtstbijzijneConcurrent": 14.95,
-      "marge": 1
-    },
-    {
-      "product": "8719214757526",
-      "ean": "8719214757526",
-      "offerId": "662ce34c-0acc-4c94-bfc7-2a94ae35a3ff",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
+      "marge": 0.46
     },
     {
       "product": "8715658390787",
@@ -3280,8 +3652,8 @@
       "ean": "8715658360995",
       "offerId": "9717d508-46dd-4a89-88b6-0925a1da0f0d",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "7640158815618",
@@ -3304,8 +3676,8 @@
       "ean": "6152200169132",
       "offerId": "e423670b-7618-45a8-a831-e3602e57edbf",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6151020434475",
@@ -3376,8 +3748,8 @@
       "ean": "8721055494461",
       "offerId": "00347bc7-9174-44da-8ecc-5e8afef7f8d4",
       "eigenPrijs": 14.5,
-      "dichtstbijzijneConcurrent": 15,
-      "marge": 0.5
+      "dichtstbijzijneConcurrent": 19.99,
+      "marge": 5.49
     },
     {
       "product": "8721055496717",
@@ -3391,9 +3763,9 @@
       "product": "8721349101075",
       "ean": "8721349101075",
       "offerId": "0cb117f6-4a8c-4a66-9dd5-6add40c6133d",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "eigenPrijs": 12.55,
+      "dichtstbijzijneConcurrent": 12.56,
+      "marge": 0.01
     },
     {
       "product": "8715658401261",
@@ -3402,14 +3774,6 @@
       "eigenPrijs": 15.95,
       "dichtstbijzijneConcurrent": 16,
       "marge": 0.05
-    },
-    {
-      "product": "8719214757397",
-      "ean": "8719214757397",
-      "offerId": "ae014b51-8c98-4dbb-8ead-d115e242801a",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
     },
     {
       "product": "8721055493464",
@@ -3428,14 +3792,6 @@
       "marge": null
     },
     {
-      "product": "8719214757496",
-      "ean": "8719214757496",
-      "offerId": "d481ab16-fb41-4fc2-8d25-6d2ca351ceba",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
-    },
-    {
       "product": "8719214756543",
       "ean": "8719214756543",
       "offerId": "d9afc2b5-568a-43ef-805c-d0bfcaf4bcb5",
@@ -3447,9 +3803,9 @@
       "product": "7640158817513",
       "ean": "7640158817513",
       "offerId": "21dec498-26fd-4854-85d3-8c12b8bfb9a6",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.67
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.21
     },
     {
       "product": "8715658350521",
@@ -3480,8 +3836,8 @@
       "ean": "8715658370147",
       "offerId": "39112988-fe7d-4a47-9f47-49d34551869e",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721055491477",
@@ -3504,8 +3860,8 @@
       "ean": "8715658380238",
       "offerId": "bcabd3ed-8f82-4308-947b-357e0f6e9811",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721349102614",
@@ -3528,8 +3884,8 @@
       "ean": "6291012874428",
       "offerId": "df4de25f-8207-428e-ad40-624b446769f7",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721055491187",
@@ -3552,8 +3908,8 @@
       "ean": "8715658360001",
       "offerId": "eec3bcea-0dde-4102-b14f-3dc63fc8b106",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "5414666007696",
@@ -3568,16 +3924,16 @@
       "ean": "8721055493280",
       "offerId": "dee695d5-293d-48ed-a958-d3f8f6c57cd3",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8715658360964",
       "ean": "8715658360964",
       "offerId": "0256e0ea-6922-42cc-8276-039dbf4e0810",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8715658400752",
@@ -3616,16 +3972,16 @@
       "ean": "7640158816875",
       "offerId": "fc2b90c5-95f8-4b88-84de-877da2f91f82",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "6291012874381",
       "ean": "6291012874381",
       "offerId": "d78f045b-7114-42a7-bda1-113cf3e49661",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8719214754792",
@@ -3664,8 +4020,8 @@
       "ean": "7640158819173",
       "offerId": "f14b535d-cbc5-4093-87a7-2a22b31c2bc1",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8715658002840",
@@ -3679,9 +4035,9 @@
       "product": "8721349100436",
       "ean": "8721349100436",
       "offerId": "d85c241d-2db2-4a48-ad98-869723c41207",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "eigenPrijs": 12.99,
+      "dichtstbijzijneConcurrent": 13.95,
+      "marge": 0.96
     },
     {
       "product": "8721349102096",
@@ -3696,8 +4052,8 @@
       "ean": "8721055492719",
       "offerId": "2f127bdd-d1c2-4edf-8214-bb568ef750f7",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8721349101129",
@@ -3720,22 +4076,22 @@
       "ean": "8715658997924",
       "offerId": "03c62672-1335-48af-97fd-2f3d73c4f1ee",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 16,
-      "marge": 1.05
+      "dichtstbijzijneConcurrent": 15.42,
+      "marge": 0.47
     },
     {
       "product": "8721349101068",
       "ean": "8721349101068",
       "offerId": "fae3387a-f14b-4435-98e6-19df2c0bb4ff",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "eigenPrijs": 12.25,
+      "dichtstbijzijneConcurrent": 12.56,
+      "marge": 0.31
     },
     {
       "product": "8719214759674",
       "ean": "8719214759674",
       "offerId": "98471ced-0e29-4865-9b4e-0eb8d1bb0df5",
-      "eigenPrijs": 12.95,
+      "eigenPrijs": 12,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -3823,7 +4179,7 @@
       "product": "8721349101730",
       "ean": "8721349101730",
       "offerId": "3b828b80-142a-46e4-9d80-3f62a24cf321",
-      "eigenPrijs": 18.95,
+      "eigenPrijs": 19.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -3840,8 +4196,8 @@
       "ean": "8715658997764",
       "offerId": "9383c8d8-6d7a-1444-e053-3c82010ae6f4",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8719214759186",
@@ -3855,7 +4211,7 @@
       "product": "6013906086096",
       "ean": "6013906086096",
       "offerId": "b219dfbd-5bbb-462e-9537-44c234d652c2",
-      "eigenPrijs": 28.95,
+      "eigenPrijs": 29.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -3927,9 +4283,9 @@
       "product": "8721055492818",
       "ean": "8721055492818",
       "offerId": "dc4dfedc-d9d0-4890-9ad4-39753b65bb28",
-      "eigenPrijs": 12.95,
+      "eigenPrijs": 13.45,
       "dichtstbijzijneConcurrent": 13.95,
-      "marge": 1
+      "marge": 0.5
     },
     {
       "product": "8721055492368",
@@ -3967,9 +4323,9 @@
       "product": "7640158815694",
       "ean": "7640158815694",
       "offerId": "e9bf0dda-90d2-478f-99ec-800b4bdaa9ab",
-      "eigenPrijs": 10.45,
-      "dichtstbijzijneConcurrent": 12.99,
-      "marge": 2.54
+      "eigenPrijs": 9.99,
+      "dichtstbijzijneConcurrent": 10.77,
+      "marge": 0.78
     },
     {
       "product": "6151018374394",
@@ -4000,8 +4356,8 @@
       "ean": "8715658340287",
       "offerId": "914ab877-03a6-4e5f-951c-ff2c5e1baa25",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8715658410126",
@@ -4023,7 +4379,7 @@
       "product": "8721055492405",
       "ean": "8721055492405",
       "offerId": "ce6e3e99-539b-41c7-bf1a-304946aad885",
-      "eigenPrijs": 14.95,
+      "eigenPrijs": 13.75,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -4031,9 +4387,9 @@
       "product": "8721055494003",
       "ean": "8721055494003",
       "offerId": "f66cede8-fee6-43b1-8a62-299f57d53fe2",
-      "eigenPrijs": 12.5,
-      "dichtstbijzijneConcurrent": 26.95,
-      "marge": 14.45
+      "eigenPrijs": 14.95,
+      "dichtstbijzijneConcurrent": 14.99,
+      "marge": 0.04
     },
     {
       "product": "8715658360896",
@@ -4060,44 +4416,36 @@
       "marge": null
     },
     {
-      "product": "8719214757472",
-      "ean": "8719214757472",
-      "offerId": "374c711a-a112-4d46-9005-065f0ec03a32",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
-    },
-    {
       "product": "8715658350453",
       "ean": "8715658350453",
       "offerId": "c2acf6a0-86ef-4819-8f75-7a2c17a0b320",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "7640158819197",
       "ean": "7640158819197",
       "offerId": "4d781c89-a5f2-4a8b-887c-c22e773eb08f",
       "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 14.99,
-      "marge": 2.04
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
     },
     {
       "product": "8715658420194",
       "ean": "8715658420194",
       "offerId": "595f4725-78a9-4f39-9d0b-925a3157eb72",
       "eigenPrijs": 17.95,
-      "dichtstbijzijneConcurrent": 18.25,
-      "marge": 0.3
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
     },
     {
       "product": "8715658002574",
       "ean": "8715658002574",
       "offerId": "43994940-ce1d-45fd-b204-404b06882546",
       "eigenPrijs": 10.99,
-      "dichtstbijzijneConcurrent": 11.19,
-      "marge": 0.2
+      "dichtstbijzijneConcurrent": 12.58,
+      "marge": 1.59
     },
     {
       "product": "8719214754556",
@@ -4148,14 +4496,6 @@
       "marge": 1.05
     },
     {
-      "product": "6291012004948",
-      "ean": "6291012004948",
-      "offerId": "4c2c03c9-8972-407b-964f-eba47ed8db0f",
-      "eigenPrijs": 17.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
-    },
-    {
       "product": "8721349103758",
       "ean": "8721349103758",
       "offerId": "611c3bb9-12ca-4844-ae75-b639c04976ba",
@@ -4204,14 +4544,6 @@
       "marge": 0.51
     },
     {
-      "product": "8715658370420",
-      "ean": "8715658370420",
-      "offerId": "3fd49f3f-25e5-4f09-8db4-68f7b9a443da",
-      "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 17.58,
-      "marge": 7.59
-    },
-    {
       "product": "6151037194195",
       "ean": "6151037194195",
       "offerId": "900ae87c-9b27-4de1-b916-5f5a5b6ed567",
@@ -4236,6 +4568,14 @@
       "marge": null
     },
     {
+      "product": "5414666001557",
+      "ean": "5414666001557",
+      "offerId": "8137feb1-3eab-37ad-e053-828b620afc45",
+      "eigenPrijs": 10.99,
+      "dichtstbijzijneConcurrent": 11.95,
+      "marge": 0.96
+    },
+    {
       "product": "8719214754808",
       "ean": "8719214754808",
       "offerId": "f157b0fe-89a8-41e4-b5bf-ad9d33c64de6",
@@ -4247,9 +4587,9 @@
       "product": "7640158814826",
       "ean": "7640158814826",
       "offerId": "70ced169-ed11-4993-b219-5366fee5700b",
-      "eigenPrijs": 10.45,
-      "dichtstbijzijneConcurrent": 11.37,
-      "marge": 0.92
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.21
     },
     {
       "product": "6291012876583",
@@ -4287,9 +4627,9 @@
       "product": "8714319237768",
       "ean": "8714319237768",
       "offerId": "e1f07d40-4c02-4602-b511-19968ad1d568",
-      "eigenPrijs": 14.25,
-      "dichtstbijzijneConcurrent": 16.93,
-      "marge": 2.68
+      "eigenPrijs": 13.49,
+      "dichtstbijzijneConcurrent": 14.84,
+      "marge": 1.35
     },
     {
       "product": "8715658401698",
@@ -4311,9 +4651,9 @@
       "product": "7640158817360",
       "ean": "7640158817360",
       "offerId": "eb7a1f1d-1da0-47f6-b9a0-6fb914121f38",
-      "eigenPrijs": 9.95,
-      "dichtstbijzijneConcurrent": 11.38,
-      "marge": 1.43
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.71,
+      "marge": 0.22
     },
     {
       "product": "8715658400745",
@@ -4328,8 +4668,8 @@
       "ean": "8721055493068",
       "offerId": "1d37afd4-529b-4dbc-bd9c-6452ac9d1ac6",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 15.95,
-      "marge": 2
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
     },
     {
       "product": "8719214758530",
@@ -4346,14 +4686,6 @@
       "eigenPrijs": 15.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
-    },
-    {
-      "product": "8721055499435",
-      "ean": "8721055499435",
-      "offerId": "6d68b37e-7014-49cc-89c2-3172d722b2af",
-      "eigenPrijs": 12.99,
-      "dichtstbijzijneConcurrent": 12.99,
-      "marge": 0
     },
     {
       "product": "7640158815755",
@@ -4391,9 +4723,9 @@
       "product": "8721055497004",
       "ean": "8721055497004",
       "offerId": "e9b282da-5b56-4b4f-97b9-fafbe05559b1",
-      "eigenPrijs": 8.95,
+      "eigenPrijs": 9.75,
       "dichtstbijzijneConcurrent": 15.95,
-      "marge": 7
+      "marge": 6.2
     },
     {
       "product": "8715658390770",
@@ -4407,7 +4739,7 @@
       "product": "8721349104212",
       "ean": "8721349104212",
       "offerId": "e0551030-2179-41cb-bc0b-01bbb0fe8335",
-      "eigenPrijs": 12.95,
+      "eigenPrijs": 14.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -4448,8 +4780,8 @@
       "ean": "8715658013020",
       "offerId": "9cc19852-5ed9-40cd-b6fa-2284efcff512",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8715658400110",
@@ -4487,9 +4819,9 @@
       "product": "7640158817407",
       "ean": "7640158817407",
       "offerId": "40b7ebfb-67b2-4507-9f4f-8aab1e2599b6",
-      "eigenPrijs": 10.75,
-      "dichtstbijzijneConcurrent": 11.37,
-      "marge": 0.62
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.71,
+      "marge": 0.22
     },
     {
       "product": "7640158816141",
@@ -4508,36 +4840,20 @@
       "marge": 0.18
     },
     {
-      "product": "5414666001366",
-      "ean": "5414666001366",
-      "offerId": "8137feb1-4641-37ad-e053-828b620afc45",
-      "eigenPrijs": 15.95,
-      "dichtstbijzijneConcurrent": 26.95,
-      "marge": 11
-    },
-    {
-      "product": "8715658370512",
-      "ean": "8715658370512",
-      "offerId": "50ffa45a-7ca9-4140-8bba-c49a96b9b452",
-      "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.54,
-      "marge": 0.55
-    },
-    {
       "product": "8721349100450",
       "ean": "8721349100450",
       "offerId": "64e9713a-62aa-40c7-aead-43596957565d",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "eigenPrijs": 12.99,
+      "dichtstbijzijneConcurrent": 13.95,
+      "marge": 0.96
     },
     {
       "product": "7640158814901",
       "ean": "7640158814901",
       "offerId": "abee99f9-a68a-4990-8ab9-6d0eb125d775",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.67
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.21
     },
     {
       "product": "8721349102645",
@@ -4656,24 +4972,16 @@
       "ean": "8721055492184",
       "offerId": "73318bb5-5178-409a-9ce7-afea1ad03680",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
-    },
-    {
-      "product": "8719214757434",
-      "ean": "8719214757434",
-      "offerId": "32f52693-cce8-464b-a456-4fc218d81e86",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8715658361015",
       "ean": "8715658361015",
       "offerId": "ec4785a4-d8ec-4005-877f-6b6bbc1a0d95",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6151009093075",
@@ -4688,8 +4996,8 @@
       "ean": "8715658009733",
       "offerId": "6a8b954d-765c-4f58-9c63-e77488c337a6",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8719214751159",
@@ -4711,9 +5019,9 @@
       "product": "8721349100443",
       "ean": "8721349100443",
       "offerId": "b810d6df-c890-4f19-ba2f-a336346ed0a3",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "eigenPrijs": 12.99,
+      "dichtstbijzijneConcurrent": 13.95,
+      "marge": 0.96
     },
     {
       "product": "8715658401056",
@@ -4736,8 +5044,8 @@
       "ean": "8715658370208",
       "offerId": "75396a91-8b02-474e-a3eb-4c471d84c948",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721055492559",
@@ -4784,8 +5092,8 @@
       "ean": "8719214759667",
       "offerId": "41884fd5-fd02-4384-9671-045d786d0ebe",
       "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
+      "dichtstbijzijneConcurrent": 15.95,
+      "marge": 3
     },
     {
       "product": "6291012871038",
@@ -4810,14 +5118,6 @@
       "eigenPrijs": 17.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
-    },
-    {
-      "product": "8719214757342",
-      "ean": "8719214757342",
-      "offerId": "abd04695-6bcf-4123-8aad-c74f5d022e26",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
     },
     {
       "product": "8719214758523",
@@ -4860,20 +5160,12 @@
       "marge": 7
     },
     {
-      "product": "8715658380030",
-      "ean": "8715658380030",
-      "offerId": "11e0d0ff-1d13-47a5-ab64-317919f32bf1",
-      "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.51,
-      "marge": 0.52
-    },
-    {
       "product": "7640158816851",
       "ean": "7640158816851",
       "offerId": "737b6396-d3ad-4b5f-a126-62011da19d88",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8715658401650",
@@ -4888,8 +5180,8 @@
       "ean": "8715658002796",
       "offerId": "f1b000cb-9da6-4cef-8d8b-4b207e2c125b",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6291012005464",
@@ -4903,9 +5195,9 @@
       "product": "8721055495826",
       "ean": "8721055495826",
       "offerId": "4f7cb544-eaad-4dd2-8a78-01b07fbecacc",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "eigenPrijs": 15.95,
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
     },
     {
       "product": "8715658013426",
@@ -4940,22 +5232,6 @@
       "marge": null
     },
     {
-      "product": "8719214757403",
-      "ean": "8719214757403",
-      "offerId": "16456ba3-03e6-42d2-b742-4f12926e44c5",
-      "eigenPrijs": 11.99,
-      "dichtstbijzijneConcurrent": 13.25,
-      "marge": 1.26
-    },
-    {
-      "product": "8719214757359",
-      "ean": "8719214757359",
-      "offerId": "623bec5c-a97a-463c-9a48-d681e3297515",
-      "eigenPrijs": 11.99,
-      "dichtstbijzijneConcurrent": 13.25,
-      "marge": 1.26
-    },
-    {
       "product": "8715658400417",
       "ean": "8715658400417",
       "offerId": "dea7cab0-8b06-4665-bc2e-e864e3f8df3b",
@@ -4968,8 +5244,8 @@
       "ean": "8721055498179",
       "offerId": "3c88fef8-2f7c-4300-a32b-50be776153c0",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8715658400523",
@@ -4996,20 +5272,20 @@
       "marge": null
     },
     {
-      "product": "8719214757458",
-      "ean": "8719214757458",
-      "offerId": "f4a0c4d0-f809-4941-837a-ee36db2ebd9b",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
-    },
-    {
       "product": "8721055493358",
       "ean": "8721055493358",
       "offerId": "28e010cb-ae5f-4433-8d17-f8fff87c130a",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
+    },
+    {
+      "product": "8715658009573",
+      "ean": "8715658009573",
+      "offerId": "509efe51-3d3f-4911-b239-0e043824f391",
+      "eigenPrijs": 11.19,
+      "dichtstbijzijneConcurrent": 12.89,
+      "marge": 1.7
     },
     {
       "product": "8719214756512",
@@ -5048,16 +5324,16 @@
       "ean": "7640158819241",
       "offerId": "6a79db46-3cae-4bfe-bd4e-a390d85c3cc7",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721055491798",
       "ean": "8721055491798",
       "offerId": "53a08d48-e36c-4d7c-982f-31c2af03e83a",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8715658401773",
@@ -5079,7 +5355,7 @@
       "product": "8721349104236",
       "ean": "8721349104236",
       "offerId": "16104894-4e0c-4104-9b87-9714506e8caa",
-      "eigenPrijs": 11.95,
+      "eigenPrijs": 13.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -5124,14 +5400,6 @@
       "marge": null
     },
     {
-      "product": "8719214757533",
-      "ean": "8719214757533",
-      "offerId": "2af2f853-8041-4c56-9195-fa7d6a94ebb4",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
-    },
-    {
       "product": "8721055494362",
       "ean": "8721055494362",
       "offerId": "8efba07e-cf18-422b-b961-d11c65ab246e",
@@ -5152,8 +5420,8 @@
       "ean": "8715658002536",
       "offerId": "40cb06d2-6e17-411d-a3cd-7bb9434d088a",
       "eigenPrijs": 10.99,
-      "dichtstbijzijneConcurrent": 11.19,
-      "marge": 0.2
+      "dichtstbijzijneConcurrent": 12.89,
+      "marge": 1.9
     },
     {
       "product": "8721349102287",
@@ -5178,22 +5446,6 @@
       "eigenPrijs": 14.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
-    },
-    {
-      "product": "8715658380801",
-      "ean": "8715658380801",
-      "offerId": "8e3710ca-2d4b-439f-84ee-97f8d4637000",
-      "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.53,
-      "marge": 0.54
-    },
-    {
-      "product": "8719214757519",
-      "ean": "8719214757519",
-      "offerId": "c0603272-6f7a-4db9-a7ea-caf5cd82001d",
-      "eigenPrijs": 11.95,
-      "dichtstbijzijneConcurrent": 12.25,
-      "marge": 0.3
     },
     {
       "product": "8715658410119",
@@ -5223,9 +5475,9 @@
       "product": "8721055492290",
       "ean": "8721055492290",
       "offerId": "c4708950-8db3-4fd0-ba16-cc1c454203dc",
-      "eigenPrijs": 11.49,
+      "eigenPrijs": 12.49,
       "dichtstbijzijneConcurrent": 12.5,
-      "marge": 1.01
+      "marge": 0.01
     },
     {
       "product": "5414666011877",
@@ -5271,9 +5523,9 @@
       "product": "7640158815144",
       "ean": "7640158815144",
       "offerId": "da4eedc8-f1ec-4c37-8835-9613428e9ea6",
-      "eigenPrijs": 12.45,
+      "eigenPrijs": 12.59,
       "dichtstbijzijneConcurrent": 12.95,
-      "marge": 0.5
+      "marge": 0.36
     },
     {
       "product": "8715658401292",
@@ -5319,9 +5571,9 @@
       "product": "7640158817735",
       "ean": "7640158817735",
       "offerId": "b9818e22-6db3-4ed6-9bc0-1a84aff87734",
-      "eigenPrijs": 10.45,
-      "dichtstbijzijneConcurrent": 16,
-      "marge": 5.55
+      "eigenPrijs": 9.99,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.71
     },
     {
       "product": "6151032821898",
@@ -5335,9 +5587,9 @@
       "product": "8721055494287",
       "ean": "8721055494287",
       "offerId": "a39e923b-1a9a-412e-9551-ad7243b8a5fb",
-      "eigenPrijs": 16.95,
+      "eigenPrijs": 19.95,
       "dichtstbijzijneConcurrent": 24.95,
-      "marge": 8
+      "marge": 5
     },
     {
       "product": "8719214757038",
@@ -5420,20 +5672,12 @@
       "marge": 1.05
     },
     {
-      "product": "8719214757410",
-      "ean": "8719214757410",
-      "offerId": "b65fd33b-e9d1-46c1-95f6-f5ec7cc0ca09",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
-    },
-    {
       "product": "8715658013082",
       "ean": "8715658013082",
       "offerId": "4eaee936-13c7-4ff9-b743-8e1e7606a936",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6151036036069",
@@ -5480,40 +5724,32 @@
       "ean": "8715658998952",
       "offerId": "e785e37a-1d43-46c0-9296-efae9ef6fa37",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 18.95,
+      "marge": 4
     },
     {
       "product": "6291012871731",
       "ean": "6291012871731",
       "offerId": "7807bef9-8748-4b23-bc93-1a153a4469c9",
-      "eigenPrijs": 14.25,
+      "eigenPrijs": 14.75,
       "dichtstbijzijneConcurrent": 14.99,
-      "marge": 0.74
+      "marge": 0.24
     },
     {
       "product": "8715658999447",
       "ean": "8715658999447",
       "offerId": "2f850afb-2a27-4bfd-be56-301f3735ea41",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721349100467",
       "ean": "8721349100467",
       "offerId": "f4c6fd91-dbac-4f84-9ab3-5c6912fba72d",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": null,
-      "marge": null
-    },
-    {
-      "product": "8715658380818",
-      "ean": "8715658380818",
-      "offerId": "5a238c64-335f-4aa3-a3db-87d69fba809f",
-      "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.54,
-      "marge": 0.55
+      "eigenPrijs": 12.99,
+      "dichtstbijzijneConcurrent": 13.95,
+      "marge": 0.96
     },
     {
       "product": "8715658390756",
@@ -5528,8 +5764,8 @@
       "ean": "8721055491828",
       "offerId": "807bac1a-a47f-481d-80d5-b529dc8a84a4",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8715658360698",
@@ -5608,8 +5844,8 @@
       "ean": "8715658361466",
       "offerId": "b49bc1a1-209c-4993-a541-c3b5979fe0b1",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6291012871465",
@@ -5631,17 +5867,9 @@
       "product": "8721055494140",
       "ean": "8721055494140",
       "offerId": "332b8384-13d8-461b-ad9f-84565f3f65cb",
-      "eigenPrijs": 13.49,
+      "eigenPrijs": 13.95,
       "dichtstbijzijneConcurrent": 14.5,
-      "marge": 1.01
-    },
-    {
-      "product": "8715658380368",
-      "ean": "8715658380368",
-      "offerId": "a729a65e-e233-c45b-e053-4782010a469d",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 14.95,
-      "marge": 0
+      "marge": 0.55
     },
     {
       "product": "8721055499428",
@@ -5700,28 +5928,12 @@
       "marge": null
     },
     {
-      "product": "8719214750084",
-      "ean": "8719214750084",
-      "offerId": "0fb874e2-9dd3-4b4e-8796-7619c4b51097",
-      "eigenPrijs": 14.75,
-      "dichtstbijzijneConcurrent": 14.75,
-      "marge": 0
-    },
-    {
       "product": "6151028564525",
       "ean": "6151028564525",
       "offerId": "d202b34b-fda6-45a8-af72-0bcba056212f",
       "eigenPrijs": 24.95,
       "dichtstbijzijneConcurrent": 24.95,
       "marge": 0
-    },
-    {
-      "product": "8719214757489",
-      "ean": "8719214757489",
-      "offerId": "3015c31e-ed71-4793-9d65-28dc1f4d745e",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
     },
     {
       "product": "8715658350064",
@@ -5743,7 +5955,7 @@
       "product": "8721055499596",
       "ean": "8721055499596",
       "offerId": "4a81ec74-0e44-4a45-bd20-f94373647b1b",
-      "eigenPrijs": 17.95,
+      "eigenPrijs": 19.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -5792,8 +6004,8 @@
       "ean": "8715658370215",
       "offerId": "506362c5-741c-4ad6-9956-2a8e91050f7c",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721055498278",
@@ -5828,14 +6040,6 @@
       "marge": null
     },
     {
-      "product": "6151029165127",
-      "ean": "6151029165127",
-      "offerId": "9aee69f8-8a51-495d-ae25-7fe2da54c8fa",
-      "eigenPrijs": 24.95,
-      "dichtstbijzijneConcurrent": 24.95,
-      "marge": 0
-    },
-    {
       "product": "8721055493525",
       "ean": "8721055493525",
       "offerId": "1a9fd320-f974-4b7a-9345-7cc969d690b4",
@@ -5856,8 +6060,8 @@
       "ean": "8715658013006",
       "offerId": "a602cfe1-8189-4c34-ae85-f9877380e747",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6291012005082",
@@ -5896,8 +6100,8 @@
       "ean": "8721055493273",
       "offerId": "dc9bb750-db7e-4b55-8160-3f6cc35693e0",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "4042342003024",
@@ -5944,8 +6148,8 @@
       "ean": "8721055491774",
       "offerId": "df0029c1-f4a4-4a9c-8802-dbe0c2d3ebf0",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8721349101518",
@@ -5967,9 +6171,9 @@
       "product": "7640158814925",
       "ean": "7640158814925",
       "offerId": "8bf91dbc-b318-43c1-b6fc-dd9454262ab0",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.67
+      "eigenPrijs": 9.99,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.71
     },
     {
       "product": "8715658350408",
@@ -6047,9 +6251,9 @@
       "product": "7640158816929",
       "ean": "7640158816929",
       "offerId": "c341a2c9-844b-40f3-ad90-203c43918f27",
-      "eigenPrijs": 24.95,
-      "dichtstbijzijneConcurrent": 26.95,
-      "marge": 2
+      "eigenPrijs": 22.95,
+      "dichtstbijzijneConcurrent": 23.7,
+      "marge": 0.75
     },
     {
       "product": "8715658420132",
@@ -6104,8 +6308,8 @@
       "ean": "8721055492740",
       "offerId": "360f3e01-54f6-4fc7-a2d9-08fee1db69f7",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "6151021264217",
@@ -6151,7 +6355,7 @@
       "product": "7640158819227",
       "ean": "7640158819227",
       "offerId": "2b96d387-1931-47a1-8839-d260fd608695",
-      "eigenPrijs": 14.95,
+      "eigenPrijs": 13.75,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -6159,9 +6363,9 @@
       "product": "8721055490814",
       "ean": "8721055490814",
       "offerId": "0bddd894-7331-483f-9d24-a1e6a6849d2a",
-      "eigenPrijs": 21.45,
-      "dichtstbijzijneConcurrent": 22.95,
-      "marge": 1.5
+      "eigenPrijs": 19.99,
+      "dichtstbijzijneConcurrent": 20.38,
+      "marge": 0.39
     },
     {
       "product": "8715658400905",
@@ -6239,9 +6443,9 @@
       "product": "8721055493723",
       "ean": "8721055493723",
       "offerId": "a2e01d57-ec5d-448b-92bc-9fca556adbf6",
-      "eigenPrijs": 14.95,
+      "eigenPrijs": 15.95,
       "dichtstbijzijneConcurrent": 16,
-      "marge": 1.05
+      "marge": 0.05
     },
     {
       "product": "8719214759650",
@@ -6271,25 +6475,17 @@
       "product": "8719214756024",
       "ean": "8719214756024",
       "offerId": "a8f5d2c0-f69f-4929-869d-b9cca960f291",
-      "eigenPrijs": 10.3,
-      "dichtstbijzijneConcurrent": 10.3,
-      "marge": 0
-    },
-    {
-      "product": "8715658370536",
-      "ean": "8715658370536",
-      "offerId": "171442cd-8a69-4d02-b284-c74464b3a0bd",
       "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 16,
-      "marge": 6.01
+      "dichtstbijzijneConcurrent": 10.1,
+      "marge": 0.11
     },
     {
       "product": "8715658360759",
       "ean": "8715658360759",
       "offerId": "8ae4084e-5308-4372-877b-da88c7f240c5",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721055499787",
@@ -6328,8 +6524,8 @@
       "ean": "8715658997795",
       "offerId": "091d40db-d2e3-4022-bea6-5ca77276b8a2",
       "eigenPrijs": 11.99,
-      "dichtstbijzijneConcurrent": 12.19,
-      "marge": 0.2
+      "dichtstbijzijneConcurrent": 13.89,
+      "marge": 1.9
     },
     {
       "product": "8721055493501",
@@ -6343,9 +6539,9 @@
       "product": "8721055497011",
       "ean": "8721055497011",
       "offerId": "9bf02504-3af5-48d6-a4ef-d984f163da88",
-      "eigenPrijs": 8.95,
+      "eigenPrijs": 8.75,
       "dichtstbijzijneConcurrent": 15.95,
-      "marge": 7
+      "marge": 7.2
     },
     {
       "product": "6151021339366",
@@ -6360,8 +6556,8 @@
       "ean": "8721055491866",
       "offerId": "55359c5c-0cc6-406d-b485-d68d2750d3b2",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 14.99,
-      "marge": 0.04
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
     },
     {
       "product": "8715658999911",
@@ -6383,7 +6579,7 @@
       "product": "8718421830695",
       "ean": "8718421830695",
       "offerId": "ad0440a1-7958-42e3-b859-e1a6a9dec325",
-      "eigenPrijs": 14.95,
+      "eigenPrijs": 13.5,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -6416,8 +6612,8 @@
       "ean": "6291012905399",
       "offerId": "2618b7f0-50e6-4cd7-9d29-336f50535bff",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721349107510",
@@ -6480,8 +6676,8 @@
       "ean": "8719214756031",
       "offerId": "c6263b05-f094-4109-b25b-97df10c90f6e",
       "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.3,
-      "marge": 0.31
+      "dichtstbijzijneConcurrent": 10.1,
+      "marge": 0.11
     },
     {
       "product": "8719214756529",
@@ -6495,9 +6691,9 @@
       "product": "8719214750022",
       "ean": "8719214750022",
       "offerId": "458c24ef-85bb-4092-8aca-cba0bfeeeb0c",
-      "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.75,
-      "marge": 0.76
+      "eigenPrijs": 11.69,
+      "dichtstbijzijneConcurrent": 12.33,
+      "marge": 0.64
     },
     {
       "product": "8719214757755",
@@ -6540,20 +6736,12 @@
       "marge": null
     },
     {
-      "product": "8721055492993",
-      "ean": "8721055492993",
-      "offerId": "ad94ec1e-fbbc-4905-a113-63a445bdad15",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 14.95,
-      "marge": 2
-    },
-    {
       "product": "8721055498391",
       "ean": "8721055498391",
       "offerId": "3a568a2d-565f-43be-a50e-e914afbeaeec",
-      "eigenPrijs": 14.95,
+      "eigenPrijs": 15.95,
       "dichtstbijzijneConcurrent": 19.99,
-      "marge": 5.04
+      "marge": 4.04
     },
     {
       "product": "8721349103789",
@@ -6568,8 +6756,8 @@
       "ean": "8721055491767",
       "offerId": "ab7c4ec3-471c-4d00-82f6-6ad25cc54707",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8715658401001",
@@ -6584,8 +6772,8 @@
       "ean": "8721055492221",
       "offerId": "dc68884f-3cd4-4262-81da-ec1c092f8edf",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8714319237379",
@@ -6600,8 +6788,8 @@
       "ean": "8715658002932",
       "offerId": "80d02dbc-f887-4c51-9c7f-7443cedf9ef8",
       "eigenPrijs": 10.99,
-      "dichtstbijzijneConcurrent": 11.19,
-      "marge": 0.2
+      "dichtstbijzijneConcurrent": 12.89,
+      "marge": 1.9
     },
     {
       "product": "8715658401049",
@@ -6631,17 +6819,9 @@
       "product": "6151031897801",
       "ean": "6151031897801",
       "offerId": "9aae7386-f21d-4526-8baf-95ccd1c16d78",
-      "eigenPrijs": 35.95,
+      "eigenPrijs": 33.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
-    },
-    {
-      "product": "8721349102706",
-      "ean": "8721349102706",
-      "offerId": "60ae84a0-99ef-4aca-b371-dadcc3f0bb29",
-      "eigenPrijs": 10.95,
-      "dichtstbijzijneConcurrent": 11,
-      "marge": 0.05
     },
     {
       "product": "6151035740790",
@@ -6671,9 +6851,9 @@
       "product": "7640158817827",
       "ean": "7640158817827",
       "offerId": "7cda1017-9ce7-4bb8-b7b9-f656464e7bd7",
-      "eigenPrijs": 9.99,
+      "eigenPrijs": 10.99,
       "dichtstbijzijneConcurrent": 15.95,
-      "marge": 5.96
+      "marge": 4.96
     },
     {
       "product": "8715658350705",
@@ -6703,7 +6883,7 @@
       "product": "8721055496731",
       "ean": "8721055496731",
       "offerId": "c6f07278-df78-49d9-9b61-dea2d2c53b6f",
-      "eigenPrijs": 8.95,
+      "eigenPrijs": 11.99,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -6808,8 +6988,8 @@
       "ean": "6291012005648",
       "offerId": "561e9d44-481d-46c4-8a20-5d904067f450",
       "eigenPrijs": 13.59,
-      "dichtstbijzijneConcurrent": 13.65,
-      "marge": 0.06
+      "dichtstbijzijneConcurrent": 26.95,
+      "marge": 13.36
     },
     {
       "product": "8721055498476",
@@ -6823,17 +7003,17 @@
       "product": "7640158817995",
       "ean": "7640158817995",
       "offerId": "e5059fcd-a2d1-4c4a-8234-3f3685003fda",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.67
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.21
     },
     {
       "product": "8715658009054",
       "ean": "8715658009054",
       "offerId": "9ed8d538-d35a-9706-e053-4782010ab731",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8720938379277",
@@ -6860,14 +7040,6 @@
       "marge": 0.4
     },
     {
-      "product": "8715658370093",
-      "ean": "8715658370093",
-      "offerId": "23c70532-b44d-4dca-9143-2acf3fdbf1f6",
-      "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.51,
-      "marge": 0.52
-    },
-    {
       "product": "8715658350071",
       "ean": "8715658350071",
       "offerId": "7ddc21ed-e2ca-4c40-a689-eefc90b5786b",
@@ -6887,9 +7059,9 @@
       "product": "8721055497530",
       "ean": "8721055497530",
       "offerId": "00e59920-9b62-4f41-bedd-a8e9c2097a82",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 18.94,
-      "marge": 8.25
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.71,
+      "marge": 0.22
     },
     {
       "product": "8719214752569",
@@ -6911,17 +7083,17 @@
       "product": "7640158816400",
       "ean": "7640158816400",
       "offerId": "6189d2f2-197f-41b1-97ee-95a8c65f436e",
-      "eigenPrijs": 10.45,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.91
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.21
     },
     {
       "product": "8715658998419",
       "ean": "8715658998419",
       "offerId": "a4bdbe6d-29c9-4a0b-a4f4-5d3ae30461da",
       "eigenPrijs": 11.99,
-      "dichtstbijzijneConcurrent": 12.19,
-      "marge": 0.2
+      "dichtstbijzijneConcurrent": 13.89,
+      "marge": 1.9
     },
     {
       "product": "8719214758561",
@@ -6943,9 +7115,9 @@
       "product": "8721055493747",
       "ean": "8721055493747",
       "offerId": "12655353-6d65-405b-b724-f99f663fa900",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "eigenPrijs": 15.95,
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 4
     },
     {
       "product": "6151028770735",
@@ -6959,9 +7131,9 @@
       "product": "8721055493181",
       "ean": "8721055493181",
       "offerId": "76f17fea-eeca-41e3-9806-d7ae621e5a9e",
-      "eigenPrijs": 25.95,
-      "dichtstbijzijneConcurrent": 26.95,
-      "marge": 1
+      "eigenPrijs": 22.99,
+      "dichtstbijzijneConcurrent": 23.7,
+      "marge": 0.71
     },
     {
       "product": "8718421831432",
@@ -6976,8 +7148,8 @@
       "ean": "8721055492733",
       "offerId": "6dc99f72-1fa0-4b20-b969-cf1c85306ce2",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8715658350637",
@@ -6992,16 +7164,16 @@
       "ean": "8715658380702",
       "offerId": "40992d73-6afd-43ff-bbc2-03eb88b25173",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721055493341",
       "ean": "8721055493341",
       "offerId": "7d0f249c-00ba-41db-8f4f-1b7939b430c3",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8719214752576",
@@ -7016,8 +7188,8 @@
       "ean": "8715658360865",
       "offerId": "39d833e2-51b6-4141-a0b1-fc47d1960a62",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721055495970",
@@ -7040,8 +7212,8 @@
       "ean": "8721055491781",
       "offerId": "41d9c4f7-aded-4e2c-9455-3edb5408f56f",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8721055492603",
@@ -7056,16 +7228,16 @@
       "ean": "8721055493297",
       "offerId": "a9b61506-78d1-404f-ab2a-a94774ae3f7a",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8721055492245",
       "ean": "8721055492245",
       "offerId": "534ab559-2486-45eb-9ad4-01e772770f66",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8715658998426",
@@ -7088,8 +7260,8 @@
       "ean": "8715658340270",
       "offerId": "e866bf71-34b1-4141-9d3d-363d8087ac8b",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6151015810888",
@@ -7112,16 +7284,16 @@
       "ean": "8715658420248",
       "offerId": "4037e15a-febc-48f9-b400-3ed485fa2187",
       "eigenPrijs": 17.95,
-      "dichtstbijzijneConcurrent": 18.25,
-      "marge": 0.3
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
     },
     {
       "product": "8715658380696",
       "ean": "8715658380696",
       "offerId": "fc804b2c-127d-47de-a6f3-849770a0e6c4",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6151038248262",
@@ -7160,8 +7332,8 @@
       "ean": "8715658380245",
       "offerId": "c81a7ed6-7e05-4281-a48c-7280e44db530",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 16,
-      "marge": 1.05
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6151031465420",
@@ -7175,7 +7347,7 @@
       "product": "8714319236709",
       "ean": "8714319236709",
       "offerId": "f8e40315-d2bb-4c4a-9d57-e9b65478adfe",
-      "eigenPrijs": 14.95,
+      "eigenPrijs": 15.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -7186,14 +7358,6 @@
       "eigenPrijs": 16.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
-    },
-    {
-      "product": "8715658998969",
-      "ean": "8715658998969",
-      "offerId": "ddcef045-0526-4e91-9948-5cce71f307c2",
-      "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 16,
-      "marge": 6.01
     },
     {
       "product": "8721055493389",
@@ -7240,8 +7404,8 @@
       "ean": "8715658350620",
       "offerId": "7534fde8-3528-4d9e-9024-86876f044c35",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8719214751098",
@@ -7256,8 +7420,8 @@
       "ean": "8715658360063",
       "offerId": "c8c70a45-4891-43e9-a945-fd373712548b",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8721349108319",
@@ -7311,9 +7475,9 @@
       "product": "8721055492771",
       "ean": "8721055492771",
       "offerId": "fcbe1f1a-764d-4791-bffd-d963b67dc6c4",
-      "eigenPrijs": 11.45,
+      "eigenPrijs": 11.99,
       "dichtstbijzijneConcurrent": 12.5,
-      "marge": 1.05
+      "marge": 0.51
     },
     {
       "product": "8721055493105",
@@ -7400,8 +7564,8 @@
       "ean": "8715658997436",
       "offerId": "c872d4bb-199b-4be6-91cd-10bd50feb7ad",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6151018397393",
@@ -7440,32 +7604,24 @@
       "ean": "8715658380689",
       "offerId": "9f587b49-4db5-4fbb-b556-b620bacd8330",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "7640158814802",
       "ean": "7640158814802",
       "offerId": "96c1a957-3ddb-4231-82ff-2add708c4957",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 11.37,
-      "marge": 0.68
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.71,
+      "marge": 0.22
     },
     {
       "product": "7640158819258",
       "ean": "7640158819258",
       "offerId": "df1ff53e-b429-4c65-b52c-9000388435bf",
       "eigenPrijs": 13.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 8
-    },
-    {
-      "product": "8719214757380",
-      "ean": "8719214757380",
-      "offerId": "2874f564-6e07-402d-9728-ee03a7add2cc",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6
     },
     {
       "product": "8718421831555",
@@ -7495,9 +7651,9 @@
       "product": "7640158815731",
       "ean": "7640158815731",
       "offerId": "075473f0-623a-4c7e-bbde-bb70c7a2c2ca",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.67
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.21
     },
     {
       "product": "6151031843891",
@@ -7520,16 +7676,16 @@
       "ean": "8715658361435",
       "offerId": "b1e19fe8-784c-472d-a065-730035d839e3",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8715658370574",
       "ean": "8715658370574",
       "offerId": "9fbe3ee8-0acd-4910-8682-2f0642d91f38",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8715658401506",
@@ -7575,9 +7731,9 @@
       "product": "8721055493440",
       "ean": "8721055493440",
       "offerId": "1d2fc58c-cb6f-4751-825b-b6d4e1342668",
-      "eigenPrijs": 11.69,
-      "dichtstbijzijneConcurrent": 11.76,
-      "marge": 0.07
+      "eigenPrijs": 13.69,
+      "dichtstbijzijneConcurrent": 14.7,
+      "marge": 1.01
     },
     {
       "product": "8719214753269",
@@ -7586,14 +7742,6 @@
       "eigenPrijs": 9,
       "dichtstbijzijneConcurrent": 9,
       "marge": 0
-    },
-    {
-      "product": "8719214757366",
-      "ean": "8719214757366",
-      "offerId": "0ff20a9b-e04b-4c7d-a7fe-a72828a6ab88",
-      "eigenPrijs": 12.95,
-      "dichtstbijzijneConcurrent": 17.95,
-      "marge": 5
     },
     {
       "product": "8721055499794",
@@ -7623,7 +7771,7 @@
       "product": "8721055499893",
       "ean": "8721055499893",
       "offerId": "439e81fd-000b-4577-be7a-9def9934ab52",
-      "eigenPrijs": 17.95,
+      "eigenPrijs": 19.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -7632,8 +7780,8 @@
       "ean": "8715658999645",
       "offerId": "f84f37b3-9c69-4396-a9fc-6d09efeeb6b5",
       "eigenPrijs": 11.99,
-      "dichtstbijzijneConcurrent": 12.19,
-      "marge": 0.2
+      "dichtstbijzijneConcurrent": 13.89,
+      "marge": 1.9
     },
     {
       "product": "6151015756759",
@@ -7656,16 +7804,16 @@
       "ean": "8721055490234",
       "offerId": "113c63b1-96ef-4c13-87b8-137cbf123ff1",
       "eigenPrijs": 10.49,
-      "dichtstbijzijneConcurrent": 11.38,
-      "marge": 0.89
+      "dichtstbijzijneConcurrent": 10.71,
+      "marge": 0.22
     },
     {
       "product": "8719214754167",
       "ean": "8719214754167",
       "offerId": "8f42d189-77c7-4b92-bedb-9ce5a1fe881d",
       "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.3,
-      "marge": 0.31
+      "dichtstbijzijneConcurrent": 10.1,
+      "marge": 0.11
     },
     {
       "product": "8715658998570",
@@ -7687,7 +7835,7 @@
       "product": "8721055498377",
       "ean": "8721055498377",
       "offerId": "89aed7d6-7600-42c5-8186-90cbdb0b5b70",
-      "eigenPrijs": 14.95,
+      "eigenPrijs": 15.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -7704,8 +7852,8 @@
       "ean": "8719214758363",
       "offerId": "733c0456-9c1d-406d-b96f-ec965616eb83",
       "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.75,
-      "marge": 0.76
+      "dichtstbijzijneConcurrent": 10.63,
+      "marge": 0.64
     },
     {
       "product": "6013902726750",
@@ -7728,14 +7876,14 @@
       "ean": "8715658002734",
       "offerId": "43f0f11c-5b2f-47dd-81e0-7482d5c7e89b",
       "eigenPrijs": 10.99,
-      "dichtstbijzijneConcurrent": 11.19,
-      "marge": 0.2
+      "dichtstbijzijneConcurrent": 12.89,
+      "marge": 1.9
     },
     {
       "product": "8718421830688",
       "ean": "8718421830688",
       "offerId": "34f6ecfb-a6cb-46c7-993f-479c228d3328",
-      "eigenPrijs": 14.95,
+      "eigenPrijs": 13.5,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -7751,9 +7899,9 @@
       "product": "8721055497028",
       "ean": "8721055497028",
       "offerId": "d1c54717-bbea-4d13-83d1-28a848503e82",
-      "eigenPrijs": 7.95,
+      "eigenPrijs": 8.75,
       "dichtstbijzijneConcurrent": 15.95,
-      "marge": 8
+      "marge": 7.2
     },
     {
       "product": "8715658360643",
@@ -7776,8 +7924,8 @@
       "ean": "8715658350361",
       "offerId": "0f64b56d-a15e-470c-9842-631cfca4f07b",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6291012000261",
@@ -7815,9 +7963,17 @@
       "product": "8721055490500",
       "ean": "8721055490500",
       "offerId": "02654581-6dff-464d-ba22-5ee20ea0575b",
-      "eigenPrijs": 6.4,
+      "eigenPrijs": 6.49,
       "dichtstbijzijneConcurrent": 6.55,
-      "marge": 0.15
+      "marge": 0.06
+    },
+    {
+      "product": "8720938379253",
+      "ean": "8720938379253",
+      "offerId": "958234b8-1a58-4893-b64b-29cb4847a23d",
+      "eigenPrijs": 15.95,
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
     },
     {
       "product": "8721055494829",
@@ -7847,9 +8003,9 @@
       "product": "7640158819265",
       "ean": "7640158819265",
       "offerId": "3015dfd9-5fc7-4767-b122-b831490e6340",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "eigenPrijs": 13.75,
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 6.2
     },
     {
       "product": "6151030861827",
@@ -7895,17 +8051,9 @@
       "product": "7640158814864",
       "ean": "7640158814864",
       "offerId": "15a10997-af8d-44e6-8d75-03242099d649",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.67
-    },
-    {
-      "product": "8721349102720",
-      "ean": "8721349102720",
-      "offerId": "9d232c2e-a4a5-4617-8e45-61f6282b1b88",
-      "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10,
-      "marge": 0.01
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.21
     },
     {
       "product": "8718421831784",
@@ -7968,24 +8116,24 @@
       "ean": "8715658350224",
       "offerId": "162ef748-5a65-4449-8c66-cf6809f3554f",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "8714319236983",
       "ean": "8714319236983",
       "offerId": "3a0fcabe-f4a4-49d0-b211-1d8bc7341f0e",
-      "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 16.92,
-      "marge": 1.97
+      "eigenPrijs": 13.95,
+      "dichtstbijzijneConcurrent": 14.81,
+      "marge": 0.86
     },
     {
       "product": "8715658002512",
       "ean": "8715658002512",
       "offerId": "605d0734-9171-4054-8977-630c0ddee2d8",
       "eigenPrijs": 10.99,
-      "dichtstbijzijneConcurrent": 11.19,
-      "marge": 0.2
+      "dichtstbijzijneConcurrent": 12.89,
+      "marge": 1.9
     },
     {
       "product": "8719214751203",
@@ -7999,17 +8147,17 @@
       "product": "8721055490531",
       "ean": "8721055490531",
       "offerId": "d06fbc84-022e-410b-be2a-f31aed86c8f8",
-      "eigenPrijs": 7.95,
+      "eigenPrijs": 8.75,
       "dichtstbijzijneConcurrent": 15.95,
-      "marge": 8
+      "marge": 7.2
     },
     {
       "product": "8721055494867",
       "ean": "8721055494867",
       "offerId": "3e0c1f3f-64fe-4dde-a706-37f2a946e597",
-      "eigenPrijs": 6.89,
+      "eigenPrijs": 6.95,
       "dichtstbijzijneConcurrent": 7.03,
-      "marge": 0.14
+      "marge": 0.08
     },
     {
       "product": "6291012899858",
@@ -8055,9 +8203,9 @@
       "product": "8719214759179",
       "ean": "8719214759179",
       "offerId": "d05d9f04-2012-4135-933e-4efcb2cd3deb",
-      "eigenPrijs": 7.65,
-      "dichtstbijzijneConcurrent": 10.3,
-      "marge": 2.65
+      "eigenPrijs": 8.25,
+      "dichtstbijzijneConcurrent": 9.2,
+      "marge": 0.95
     },
     {
       "product": "8721055491156",
@@ -8072,16 +8220,16 @@
       "ean": "8721055491453",
       "offerId": "8569be83-0538-4ea2-a70e-3bc79c216d47",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "7640158816295",
       "ean": "7640158816295",
       "offerId": "6d16f30c-5080-47c5-92cb-7219935e673b",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 11.37,
-      "marge": 0.68
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.71,
+      "marge": 0.22
     },
     {
       "product": "8718421831197",
@@ -8090,14 +8238,6 @@
       "eigenPrijs": 12.5,
       "dichtstbijzijneConcurrent": 12.5,
       "marge": 0
-    },
-    {
-      "product": "8715658362012",
-      "ean": "8715658362012",
-      "offerId": "cd08cc55-4736-4446-9b7b-27329a4a8552",
-      "eigenPrijs": 35.95,
-      "dichtstbijzijneConcurrent": 42,
-      "marge": 6.05
     },
     {
       "product": "8721055498452",
@@ -8119,9 +8259,9 @@
       "product": "7640158814949",
       "ean": "7640158814949",
       "offerId": "81f13e4e-503c-4a64-b854-5f4ea3cb085c",
-      "eigenPrijs": 10.45,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.91
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.21
     },
     {
       "product": "8721055496724",
@@ -8156,14 +8296,6 @@
       "marge": null
     },
     {
-      "product": "8719214759162",
-      "ean": "8719214759162",
-      "offerId": "e93e8b1e-c5c2-4963-b7d0-c1a335035ed3",
-      "eigenPrijs": 7.95,
-      "dichtstbijzijneConcurrent": 11,
-      "marge": 3.05
-    },
-    {
       "product": "7640158817797",
       "ean": "7640158817797",
       "offerId": "bd0b8669-78c9-4a53-ae96-761380e56b83",
@@ -8176,8 +8308,8 @@
       "ean": "8715658360018",
       "offerId": "9d081ca4-1ede-b02c-e053-4782010ade58",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 21.95,
-      "marge": 7
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "6151028763713",
@@ -8231,17 +8363,17 @@
       "product": "7640158815656",
       "ean": "7640158815656",
       "offerId": "7527779a-125a-4253-adaa-e4d5e7e7eafd",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.67
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.21
     },
     {
       "product": "7640158815717",
       "ean": "7640158815717",
       "offerId": "aca85904-b257-49dd-9b69-cd132c7037e1",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 11.36,
-      "marge": 0.67
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.71,
+      "marge": 0.22
     },
     {
       "product": "8715658360070",
@@ -8263,17 +8395,17 @@
       "product": "7640158815557",
       "ean": "7640158815557",
       "offerId": "6479b95c-9e40-4501-ab39-de75cad81913",
-      "eigenPrijs": 11.45,
-      "dichtstbijzijneConcurrent": 11.5,
-      "marge": 0.05
+      "eigenPrijs": 11.4,
+      "dichtstbijzijneConcurrent": 11.4,
+      "marge": 0
     },
     {
       "product": "7640158815007",
       "ean": "7640158815007",
       "offerId": "c9139afb-7b7e-4c9a-999e-728779c55535",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 12.25,
-      "marge": 1.56
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.7,
+      "marge": 0.21
     },
     {
       "product": "7640158815779",
@@ -8327,9 +8459,9 @@
       "product": "8721055493709",
       "ean": "8721055493709",
       "offerId": "954dabbe-d299-4c6a-ad52-8f6084932130",
-      "eigenPrijs": 14.95,
+      "eigenPrijs": 15.95,
       "dichtstbijzijneConcurrent": 16,
-      "marge": 1.05
+      "marge": 0.05
     },
     {
       "product": "8719214751654",
@@ -8338,14 +8470,6 @@
       "eigenPrijs": 12,
       "dichtstbijzijneConcurrent": 12,
       "marge": 0
-    },
-    {
-      "product": "8719214750749",
-      "ean": "8719214750749",
-      "offerId": "9858c30e-9291-700e-e053-4782010a1b1a",
-      "eigenPrijs": 9.79,
-      "dichtstbijzijneConcurrent": 10,
-      "marge": 0.21
     },
     {
       "product": "7640158815120",
@@ -8383,9 +8507,9 @@
       "product": "8715658009566",
       "ean": "8715658009566",
       "offerId": "86778954-e0c5-4656-9e0a-75ebdc01d0da",
-      "eigenPrijs": 10.49,
-      "dichtstbijzijneConcurrent": 11.19,
-      "marge": 0.7
+      "eigenPrijs": 11,
+      "dichtstbijzijneConcurrent": 12.89,
+      "marge": 1.89
     },
     {
       "product": "8715658391128",
@@ -8408,8 +8532,8 @@
       "ean": "8715658370178",
       "offerId": "c3bbcc74-53da-487d-9d3e-98ae380a3d1a",
       "eigenPrijs": 11.99,
-      "dichtstbijzijneConcurrent": 12.19,
-      "marge": 0.2
+      "dichtstbijzijneConcurrent": null,
+      "marge": null
     },
     {
       "product": "8715658360056",
@@ -8423,25 +8547,17 @@
       "product": "7640158814963",
       "ean": "7640158814963",
       "offerId": "daf67b2e-15c3-42f3-941c-7521c79a37e5",
-      "eigenPrijs": 10.69,
-      "dichtstbijzijneConcurrent": 11.37,
-      "marge": 0.68
+      "eigenPrijs": 10.49,
+      "dichtstbijzijneConcurrent": 10.71,
+      "marge": 0.22
     },
     {
       "product": "8719214754204",
       "ean": "8719214754204",
       "offerId": "eb4ea7b4-fdff-4b86-a178-035c0ea8990c",
-      "eigenPrijs": 10.3,
-      "dichtstbijzijneConcurrent": 10.3,
-      "marge": 0
-    },
-    {
-      "product": "8719214758448",
-      "ean": "8719214758448",
-      "offerId": "ffa4f8a2-a75f-4ccc-b2ce-d8be89207b5c",
-      "eigenPrijs": 10.3,
-      "dichtstbijzijneConcurrent": 10.3,
-      "marge": 0
+      "eigenPrijs": 9.99,
+      "dichtstbijzijneConcurrent": 10.1,
+      "marge": 0.11
     },
     {
       "product": "8720935400080",
@@ -8500,14 +8616,6 @@
       "marge": null
     },
     {
-      "product": "8715658998464",
-      "ean": "8715658998464",
-      "offerId": "ee71e46e-27eb-4a35-b955-01ff5b7dd975",
-      "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.51,
-      "marge": 0.52
-    },
-    {
       "product": "6291012010161",
       "ean": "6291012010161",
       "offerId": "04ac7266-8953-45c4-960f-64aec0651f75",
@@ -8535,9 +8643,9 @@
       "product": "8721055494720",
       "ean": "8721055494720",
       "offerId": "60c594b9-ce17-4590-a4ae-8e2848171eeb",
-      "eigenPrijs": 15.49,
-      "dichtstbijzijneConcurrent": 16.4,
-      "marge": 0.91
+      "eigenPrijs": 15.95,
+      "dichtstbijzijneConcurrent": 17.2,
+      "marge": 1.25
     },
     {
       "product": "8715658010579",
@@ -8567,9 +8675,9 @@
       "product": "8718421831579",
       "ean": "8718421831579",
       "offerId": "9425d732-a4f8-7dc5-e053-3c82010aee28",
-      "eigenPrijs": 9.99,
+      "eigenPrijs": 10.39,
       "dichtstbijzijneConcurrent": 10.93,
-      "marge": 0.94
+      "marge": 0.54
     },
     {
       "product": "8715658390220",
@@ -8583,17 +8691,17 @@
       "product": "8715658007036",
       "ean": "8715658007036",
       "offerId": "41d63a4b-f592-41cf-a065-e07daedde518",
-      "eigenPrijs": 10.59,
-      "dichtstbijzijneConcurrent": 11.19,
-      "marge": 0.6
+      "eigenPrijs": 11,
+      "dichtstbijzijneConcurrent": 12.89,
+      "marge": 1.89
     },
     {
       "product": "8715658997702",
       "ean": "8715658997702",
       "offerId": "3e763d45-2a8c-429d-ad4e-722a6396d0ca",
       "eigenPrijs": 14.95,
-      "dichtstbijzijneConcurrent": 16,
-      "marge": 1.05
+      "dichtstbijzijneConcurrent": 19.95,
+      "marge": 5
     },
     {
       "product": "7438235478432",
@@ -8639,7 +8747,7 @@
       "product": "8721055495789",
       "ean": "8721055495789",
       "offerId": "5e4f9d63-5d42-4b9f-b5c5-037b13640cd3",
-      "eigenPrijs": 14.95,
+      "eigenPrijs": 15.95,
       "dichtstbijzijneConcurrent": null,
       "marge": null
     },
@@ -8647,9 +8755,9 @@
       "product": "8721055491392",
       "ean": "8721055491392",
       "offerId": "d24e8cd2-869b-40ff-8df0-3d964804b02c",
-      "eigenPrijs": 14.95,
+      "eigenPrijs": 15.95,
       "dichtstbijzijneConcurrent": 16,
-      "marge": 1.05
+      "marge": 0.05
     },
     {
       "product": "8715658400721",
@@ -8680,32 +8788,24 @@
       "ean": "8719214754150",
       "offerId": "703f2870-b65a-4033-8b22-89771299d9e4",
       "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.3,
-      "marge": 0.31
+      "dichtstbijzijneConcurrent": 10.1,
+      "marge": 0.11
     },
     {
       "product": "7640158815205",
       "ean": "7640158815205",
       "offerId": "9a20b0f6-e9c9-4587-b232-ed4d62e5ff77",
       "eigenPrijs": 9.99,
-      "dichtstbijzijneConcurrent": 10.3,
-      "marge": 0.31
+      "dichtstbijzijneConcurrent": 10.1,
+      "marge": 0.11
     },
     {
       "product": "8721055490524",
       "ean": "8721055490524",
       "offerId": "b55b819e-2e98-4ec0-9b50-500e3476ef01",
-      "eigenPrijs": 6.4,
+      "eigenPrijs": 6.49,
       "dichtstbijzijneConcurrent": 6.55,
-      "marge": 0.15
-    },
-    {
-      "product": "5414666001953",
-      "ean": "5414666001953",
-      "offerId": "8137feb2-4bb6-37ad-e053-828b620afc45",
-      "eigenPrijs": 10.45,
-      "dichtstbijzijneConcurrent": 11.11,
-      "marge": 0.66
+      "marge": 0.06
     },
     {
       "product": "8720935400073",
